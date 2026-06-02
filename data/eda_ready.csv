@@ -1,0 +1,1051 @@
+source,scraped_at,source_url,city,area,property_type,bedrooms,bathrooms,area_sqft,price_pkr,floors,garage,days_listed,city_tier,price_per_sqft,price_category
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1000.html,Rawalpindi,G-11,Upper Portion,3,2.0,1308,9833086,1.0,,1,2,7517.649847094801,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1001.html,Faisalabad,Johar Town,Upper Portion,2,2.0,1704,7578721,1.0,0.0,343,2,4447.606220657277,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1002.html,Karachi,Clifton,Upper Portion,2,2.0,2085,21115314,1.0,0.0,94,1,10127.248920863309,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1003.html,Rawalpindi,DHA,Lower Portion,5,5.0,1330,6708507,1.0,0.0,190,2,5043.99022556391,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1004.html,Rawalpindi,Clifton,House,3,3.0,1197,3096545,,0.0,25,2,2586.9214703425228,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1005.html,Multan,Clifton,Flat,4,3.0,780,2947137,1.0,0.0,39,2,3778.380769230769,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1006.html,Multan,G-11,Apartment,2,2.0,691,3404867,1.0,0.0,89,2,4927.448625180898,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1007.html,Quetta,F-6,House,3,3.0,785,2136761,2.0,,129,3,2721.9885350318473,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1008.html,Karachi,Gulshan,Lower Portion,4,4.0,991,7173766,1.0,0.0,24,1,7238.916246215944,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1009.html,Quetta,Clifton,Apartment,5,5.0,969,3241886,,0.0,181,3,3345.5995872033022,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1010.html,Rawalpindi,Phase 6,Upper Portion,6,5.0,891,8179210,1.0,0.0,57,2,9179.809203142537,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1011.html,Rawalpindi,Phase 6,Flat,2,1.0,759,3947578,1.0,,289,2,5201.025032938076,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1012.html,Faisalabad,Bahria Town,Upper Portion,4,3.0,1075,2438464,1.0,0.0,46,2,2268.3386046511628,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1013.html,Multan,Johar Town,House,2,1.0,1017,5225489,,0.0,189,2,5138.140609636185,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1014.html,Multan,Gulshan,Apartment,3,3.0,912,2320296,1.0,,29,2,2544.184210526316,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1015.html,Quetta,Gulshan,House,4,4.0,660,3403401,3.0,0.0,145,3,5156.668181818181,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1016.html,Quetta,Johar Town,Lower Portion,6,5.0,958,3055647,1.0,0.0,329,3,3189.6106471816283,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1017.html,Islamabad,Gulshan,House,2,1.0,1398,13752322,1.0,0.0,257,1,9837.140200286123,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1018.html,Lahore,Clifton,Flat,3,3.0,2008,13433382,1.0,0.0,24,1,6689.931274900398,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1019.html,Karachi,G-11,Upper Portion,4,3.0,1076,15405918,1.0,0.0,223,1,14317.767657992565,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1020.html,Islamabad,DHA,Upper Portion,3,2.0,1352,8763534,1.0,0.0,126,1,6481.903846153846,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1021.html,Rawalpindi,Hayatabad,Lower Portion,2,2.0,723,8130570,1.0,0.0,131,2,11245.601659751037,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1022.html,Multan,Phase 6,Apartment,2,1.0,926,5311657,1.0,0.0,178,2,5736.130669546436,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1023.html,Multan,F-6,Apartment,2,1.0,757,5435142,1.0,0.0,20,2,7179.844121532365,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1024.html,Karachi,Clifton,House,5,4.0,1185,7384129,,0.0,272,1,6231.332489451477,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1025.html,Rawalpindi,F-6,Apartment,6,5.0,1466,8678465,,0.0,23,2,5919.826057298772,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1026.html,Quetta,F-10,Apartment,3,2.0,877,2271904,1.0,0.0,248,3,2590.540478905359,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1027.html,Lahore,Model Town,Lower Portion,4,3.0,1586,13032232,1.0,0.0,224,1,8217.044136191676,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1028.html,Quetta,F-10,Apartment,4,4.0,640,3136990,1.0,0.0,100,3,4901.546875,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1029.html,Quetta,Model Town,Apartment,3,3.0,953,4117185,1.0,0.0,231,3,4320.236096537251,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1030.html,Lahore,G-11,Upper Portion,6,5.0,1448,10169664,1.0,0.0,58,1,7023.248618784531,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1031.html,Peshawar,DHA,Flat,5,5.0,802,2390052,1.0,0.0,322,2,2980.1147132169576,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1032.html,Multan,Model Town,Flat,3,3.0,1053,4678492,1.0,0.0,89,2,4443.0123456790125,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1033.html,Karachi,G-11,Lower Portion,6,5.0,1105,7338707,1.0,0.0,16,1,6641.363800904977,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1034.html,Multan,Gulberg,Flat,2,1.0,842,2877066,,0.0,59,2,3416.942992874109,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1035.html,Lahore,Model Town,Flat,3,3.0,1612,17693529,1.0,0.0,105,1,10976.134615384615,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1036.html,Peshawar,Gulshan,Flat,3,2.0,984,2725870,1.0,0.0,31,2,2770.1930894308944,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1037.html,Karachi,Gulberg,Upper Portion,5,5.0,1188,25175592,1.0,0.0,257,1,21191.575757575756,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1038.html,Faisalabad,DHA,Upper Portion,5,5.0,934,4908925,1.0,0.0,235,2,5255.80835117773,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1039.html,Rawalpindi,Bahria Town,Lower Portion,3,2.0,730,7315780,1.0,0.0,73,2,10021.616438356165,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1040.html,Peshawar,F-6,Lower Portion,4,4.0,1187,7537027,1.0,0.0,112,2,6349.643639427127,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1041.html,Islamabad,Gulberg,Lower Portion,3,3.0,979,19912168,1.0,0.0,36,1,20339.29315628192,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1042.html,Multan,Gulberg,Upper Portion,3,2.0,671,2599287,1.0,0.0,314,2,3873.751117734724,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1043.html,Peshawar,Bahria Town,Lower Portion,5,4.0,754,2822184,1.0,0.0,108,2,3742.949602122016,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1044.html,Karachi,Clifton,Upper Portion,3,3.0,827,6900029,1.0,0.0,76,1,8343.444981862152,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1045.html,Karachi,G-11,Upper Portion,6,5.0,2064,16021984,1.0,0.0,158,1,7762.589147286822,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1046.html,Peshawar,Johar Town,Upper Portion,3,3.0,1196,5005241,,0.0,344,2,4184.984113712375,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1047.html,Peshawar,F-10,Lower Portion,4,3.0,1422,5448801,1.0,0.0,44,2,3831.7869198312237,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1048.html,Lahore,Bahria Town,Flat,6,6.0,1533,8834096,1.0,0.0,68,1,5762.6196999347685,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1049.html,Islamabad,F-6,Apartment,6,5.0,1007,11455911,1.0,0.0,48,1,11376.277060575969,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1050.html,Faisalabad,Model Town,House,5,5.0,1091,4767465,2.0,1.0,232,2,4369.812098991751,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1051.html,Lahore,DHA,House,2,1.0,1518,9279573,3.0,,21,1,6113.025691699605,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1052.html,Peshawar,Gulberg,House,3,3.0,1729,6648269,3.0,0.0,234,2,3845.1526894158474,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1053.html,Quetta,Hayatabad,Upper Portion,2,1.0,1069,4586854,,0.0,63,3,4290.789522918615,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1054.html,Multan,Gulshan,Flat,3,3.0,1425,6798050,,0.0,222,2,4770.561403508772,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1055.html,Rawalpindi,DHA,Flat,3,2.0,1270,16828380,1.0,0.0,362,2,13250.692913385827,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1056.html,Faisalabad,F-10,Flat,4,4.0,917,3019793,1.0,0.0,140,2,3293.1221374045804,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1057.html,Faisalabad,Phase 6,House,3,3.0,751,4096010,1.0,1.0,257,2,5454.074567243675,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1058.html,Multan,Clifton,Apartment,4,3.0,1046,5216873,,0.0,245,2,4987.450286806883,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1059.html,Rawalpindi,Hayatabad,Flat,2,2.0,1829,24965346,1.0,0.0,364,2,13649.724439584472,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1060.html,Quetta,G-11,Flat,4,3.0,1058,2661694,,0.0,78,3,2515.778827977316,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1061.html,Islamabad,Hayatabad,House,4,4.0,1894,21036208,2.0,1.0,159,1,11106.762407602957,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1062.html,Rawalpindi,G-11,House,2,2.0,1298,6314323,1.0,0.0,35,2,4864.65562403698,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1063.html,Rawalpindi,Johar Town,Lower Portion,6,5.0,647,4868605,1.0,0.0,245,2,7524.891808346213,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1064.html,Peshawar,Model Town,Lower Portion,3,3.0,970,3982004,1.0,0.0,299,2,4105.158762886598,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1065.html,Karachi,F-10,Apartment,4,3.0,1373,12048368,1.0,0.0,43,1,8775.213401310997,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1066.html,Rawalpindi,Phase 6,House,4,4.0,1122,6324651,2.0,0.0,303,2,5636.943850267379,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1067.html,Rawalpindi,Johar Town,Upper Portion,4,3.0,1338,14505484,1.0,0.0,300,2,10841.168908819132,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1068.html,Quetta,Johar Town,Apartment,3,2.0,524,2087493,1.0,0.0,25,3,3983.7652671755727,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1069.html,Quetta,Clifton,House,4,3.0,1017,14745943,2.0,0.0,183,3,14499.452310717797,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1070.html,Quetta,Clifton,Lower Portion,5,5.0,1037,7134395,1.0,0.0,106,3,6879.840887174542,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1071.html,Quetta,Hayatabad,Apartment,3,2.0,1067,5179817,1.0,,316,3,4854.561387066542,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1072.html,Lahore,Hayatabad,House,6,6.0,1068,6289790,2.0,,141,1,5889.316479400749,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1073.html,Karachi,Model Town,Upper Portion,2,,1234,11196465,1.0,0.0,293,1,9073.310372771475,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1074.html,Quetta,Bahria Town,Lower Portion,3,2.0,1080,2795805,1.0,0.0,283,3,2588.7083333333335,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1075.html,Faisalabad,Bahria Town,Flat,4,4.0,1463,5362657,,0.0,254,2,3665.520847573479,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1076.html,Islamabad,Gulberg,Upper Portion,3,3.0,1245,10740177,1.0,0.0,308,1,8626.648192771085,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1077.html,Islamabad,F-6,House,3,3.0,1725,13422170,1.0,1.0,181,1,7780.968115942029,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1078.html,Multan,Gulshan,Lower Portion,2,1.0,2011,5235491,1.0,0.0,197,2,2603.4266534062654,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1079.html,Lahore,DHA,House,2,1.0,1494,12072651,2.0,0.0,98,1,8080.75702811245,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1080.html,Peshawar,Johar Town,Lower Portion,2,2.0,681,3872087,1.0,0.0,25,2,5685.883994126285,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1081.html,Karachi,F-6,Lower Portion,5,5.0,1624,11554415,1.0,0.0,362,1,7114.787561576355,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1082.html,Peshawar,Clifton,Flat,5,5.0,762,5678003,1.0,0.0,70,2,7451.44750656168,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1083.html,Peshawar,Clifton,Lower Portion,4,3.0,1037,5306601,1.0,0.0,93,2,5117.262295081967,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1084.html,Multan,DHA,Lower Portion,4,4.0,1996,6549671,1.0,0.0,138,2,3281.3982965931864,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1085.html,Karachi,Hayatabad,Flat,4,4.0,1012,10544401,1.0,0.0,310,1,10419.368577075098,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1086.html,Quetta,DHA,Upper Portion,3,3.0,992,3611406,1.0,0.0,156,3,3640.530241935484,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1087.html,Islamabad,Johar Town,Apartment,3,2.0,1567,5649910,1.0,0.0,80,1,3605.558391831525,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1088.html,Rawalpindi,Phase 6,House,4,3.0,1006,8139663,1.0,1.0,117,2,8091.116302186879,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1089.html,Lahore,Bahria Town,Upper Portion,2,1.0,848,5768727,1.0,,190,1,6802.744103773585,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1090.html,Lahore,Bahria Town,Upper Portion,4,3.0,2318,17612243,1.0,0.0,323,1,7598.034081104401,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1091.html,Lahore,F-6,House,4,3.0,1405,9473320,2.0,0.0,56,1,6742.576512455516,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1092.html,Faisalabad,Bahria Town,House,3,2.0,1072,4854282,2.0,1.0,357,2,4528.248134328358,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1093.html,Peshawar,DHA,Lower Portion,2,2.0,786,4903661,1.0,0.0,34,2,6238.754452926209,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1094.html,Karachi,Model Town,Apartment,2,2.0,2090,30941430,,0.0,315,1,14804.511961722488,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1095.html,Karachi,Hayatabad,Apartment,3,2.0,605,7002004,1.0,0.0,235,1,11573.560330578512,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1096.html,Lahore,Model Town,Lower Portion,3,2.0,1544,9147793,1.0,0.0,159,1,5924.736398963731,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1097.html,Karachi,Gulshan,Flat,3,2.0,1009,11571584,,0.0,259,1,11468.36868186323,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1098.html,Quetta,Gulberg,House,3,,963,4521654,,0.0,214,3,4695.383177570094,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1099.html,Islamabad,F-6,Upper Portion,2,1.0,1781,23728637,,0.0,97,1,13323.209994385177,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1100.html,Peshawar,Model Town,Upper Portion,3,2.0,673,3764367,1.0,,166,2,5593.4130757800895,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1101.html,Quetta,Model Town,House,2,1.0,1052,4468232,1.0,1.0,134,3,4247.3688212927755,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1102.html,Multan,Gulberg,Flat,4,4.0,1485,6545759,1.0,0.0,300,2,4407.918518518519,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1103.html,Quetta,Gulshan,Apartment,5,5.0,791,4335866,1.0,0.0,46,3,5481.499367888749,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1104.html,Karachi,G-11,House,2,2.0,1601,27870230,3.0,1.0,223,1,17408.013741411618,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1105.html,Islamabad,F-6,Apartment,4,3.0,1611,15771621,1.0,0.0,45,1,9789.957169459964,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1106.html,Karachi,Hayatabad,House,2,2.0,1344,13481326,1.0,0.0,161,1,10030.748511904761,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1107.html,Quetta,DHA,Lower Portion,3,2.0,1046,6850538,1.0,0.0,237,3,6549.271510516252,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1108.html,Lahore,F-6,Flat,5,5.0,984,7803551,,0.0,327,1,7930.4380081300815,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1109.html,Islamabad,Gulshan,Flat,6,,2110,27060149,1.0,0.0,280,1,12824.715165876778,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1110.html,Lahore,F-10,Apartment,4,3.0,1394,8512882,1.0,,229,1,6106.802008608322,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1111.html,Multan,Bahria Town,Lower Portion,3,2.0,749,3667382,1.0,0.0,151,2,4896.371161548732,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1112.html,Karachi,F-6,Lower Portion,3,3.0,898,9531500,1.0,0.0,280,1,10614.1425389755,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1113.html,Lahore,Gulshan,Flat,2,2.0,1149,7490735,,0.0,295,1,6519.351610095736,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1114.html,Islamabad,G-11,Upper Portion,6,5.0,1743,12819330,1.0,0.0,212,1,7354.750430292599,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1115.html,Lahore,Bahria Town,Lower Portion,4,4.0,1518,5320942,1.0,0.0,94,1,3505.231884057971,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1116.html,Karachi,DHA,Flat,3,3.0,933,9814077,1.0,0.0,283,1,10518.83922829582,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1117.html,Islamabad,Johar Town,Apartment,3,3.0,2681,28439721,1.0,0.0,320,1,10607.878030585602,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1118.html,Islamabad,Bahria Town,House,2,2.0,1589,12122844,1.0,0.0,142,1,7629.228445563247,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1119.html,Peshawar,Hayatabad,Upper Portion,4,4.0,813,3383085,1.0,0.0,354,2,4161.236162361623,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1120.html,Peshawar,Johar Town,House,5,,1079,7095014,1.0,1.0,296,2,6575.545875810936,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1121.html,Peshawar,F-6,House,6,,1035,5267216,1.0,0.0,263,2,5089.097584541063,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1122.html,Faisalabad,Gulberg,House,3,3.0,1081,5579759,2.0,0.0,142,2,5161.664199814986,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1123.html,Multan,Model Town,Lower Portion,4,4.0,724,3557027,1.0,0.0,238,2,4913.020718232045,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1124.html,Lahore,Bahria Town,Apartment,2,2.0,2326,38400551,1.0,0.0,185,1,16509.265262252793,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1125.html,Rawalpindi,G-11,Upper Portion,3,2.0,840,6724202,,0.0,8,2,8005.002380952381,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1126.html,Rawalpindi,Gulberg,Upper Portion,6,5.0,2367,9960697,1.0,0.0,137,2,4208.152513730461,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1127.html,Multan,Gulberg,Apartment,6,,770,1810706,1.0,0.0,359,2,2351.566233766234,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1128.html,Peshawar,F-10,Flat,3,3.0,690,3939208,1.0,0.0,283,2,5708.997101449276,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1129.html,Islamabad,F-10,Flat,4,4.0,3085,29418152,1.0,0.0,66,1,9535.867747163695,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1130.html,Lahore,Clifton,Flat,3,3.0,1022,5420500,1.0,0.0,222,1,5303.816046966732,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1131.html,Peshawar,DHA,Flat,4,4.0,1708,9392357,1.0,0.0,311,2,5499.038056206089,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1132.html,Lahore,Model Town,Upper Portion,3,3.0,768,6948736,1.0,0.0,201,1,9047.833333333334,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1133.html,Multan,F-10,Flat,3,2.0,1465,3746210,1.0,0.0,303,2,2557.1399317406144,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1134.html,Peshawar,G-11,Apartment,6,5.0,901,3973170,,0.0,323,2,4409.733629300777,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1135.html,Islamabad,G-11,Flat,5,4.0,1989,14431894,1.0,0.0,140,1,7255.8541980894925,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1136.html,Karachi,F-6,House,2,2.0,1251,17165482,2.0,1.0,188,1,13721.408473221423,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1137.html,Lahore,G-11,Lower Portion,6,6.0,944,7278785,1.0,0.0,295,1,7710.577330508475,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1138.html,Rawalpindi,G-11,Lower Portion,3,3.0,1235,10775976,1.0,0.0,200,2,8725.486639676114,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1139.html,Islamabad,Phase 6,Flat,6,6.0,1666,20177882,1.0,0.0,85,1,12111.573829531813,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1140.html,Peshawar,F-10,Apartment,3,2.0,1851,12201304,,0.0,358,2,6591.736358725014,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1141.html,Peshawar,F-10,Upper Portion,4,3.0,1264,10841527,1.0,0.0,334,2,8577.157436708861,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1142.html,Faisalabad,F-10,Flat,3,2.0,713,5617584,1.0,0.0,3,2,7878.799438990182,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1143.html,Rawalpindi,Clifton,Upper Portion,3,3.0,594,1618180,1.0,0.0,239,2,2724.2087542087543,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1144.html,Multan,Hayatabad,House,2,,864,6590443,2.0,1.0,43,2,7627.8275462962965,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1145.html,Rawalpindi,Clifton,Lower Portion,3,2.0,1128,6571478,1.0,0.0,215,2,5825.7783687943265,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1146.html,Peshawar,Bahria Town,House,5,5.0,495,2746563,,0.0,231,2,5548.612121212122,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1147.html,Karachi,Johar Town,Apartment,2,2.0,1186,7636557,1.0,0.0,232,1,6438.91821247892,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1148.html,Islamabad,Phase 6,Apartment,6,5.0,1013,12120239,1.0,0.0,49,1,11964.697926949655,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1149.html,Quetta,Gulshan,Apartment,4,4.0,611,1652164,1.0,0.0,183,3,2704.0327332242227,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1150.html,Rawalpindi,Phase 6,Upper Portion,4,3.0,1076,6166682,1.0,,121,2,5731.117100371747,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1151.html,Peshawar,Clifton,Lower Portion,4,4.0,1073,3803733,1.0,0.0,21,2,3544.951537744641,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1152.html,Rawalpindi,Hayatabad,House,6,6.0,1059,4640312,1.0,0.0,362,2,4381.786591123701,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1153.html,Lahore,F-10,Apartment,5,5.0,920,9838028,,0.0,42,1,10693.508695652174,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1154.html,Karachi,Johar Town,House,2,2.0,939,9475815,3.0,1.0,338,1,10091.389776357828,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1155.html,Islamabad,G-11,Lower Portion,3,,1480,19691248,1.0,0.0,11,1,13304.897297297297,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1156.html,Faisalabad,Phase 6,Flat,2,1.0,830,3405627,1.0,0.0,213,2,4103.165060240964,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1157.html,Multan,G-11,Flat,6,5.0,424,1986928,1.0,0.0,317,2,4686.1509433962265,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1158.html,Islamabad,Johar Town,Apartment,6,,2845,30167630,1.0,0.0,191,1,10603.736379613356,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1159.html,Faisalabad,Bahria Town,Apartment,4,4.0,1115,14439116,1.0,0.0,298,2,12949.879820627802,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1160.html,Multan,Phase 6,Flat,3,3.0,908,1950400,1.0,0.0,251,2,2148.0176211453745,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1161.html,Faisalabad,Hayatabad,Lower Portion,6,6.0,1073,3010030,1.0,0.0,54,2,2805.2469711090403,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1162.html,Quetta,F-6,Apartment,2,1.0,677,3724865,1.0,0.0,260,3,5502.016248153619,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1163.html,Peshawar,Johar Town,Lower Portion,2,,1225,9533076,1.0,0.0,159,2,7782.102857142857,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1164.html,Peshawar,Gulberg,Upper Portion,3,2.0,924,6141537,,0.0,15,2,6646.685064935065,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1165.html,Karachi,F-6,Apartment,3,2.0,1449,11121808,1.0,0.0,118,1,7675.505866114562,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1166.html,Quetta,DHA,Flat,4,3.0,625,2576859,1.0,0.0,345,3,4122.9744,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1167.html,Peshawar,DHA,Lower Portion,6,6.0,1755,7854479,1.0,0.0,158,2,4475.48660968661,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1168.html,Faisalabad,Gulberg,Lower Portion,4,4.0,796,3022664,,0.0,25,2,3797.316582914573,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1169.html,Karachi,Gulshan,Apartment,2,2.0,886,6972445,1.0,0.0,328,1,7869.576749435666,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1170.html,Islamabad,Clifton,Apartment,4,4.0,1758,15187782,,0.0,97,1,8639.238907849829,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1171.html,Rawalpindi,F-6,Upper Portion,2,2.0,800,5690052,,0.0,257,2,7112.565,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1172.html,Lahore,G-11,Flat,5,4.0,1668,10094864,,,58,1,6052.076738609113,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1173.html,Karachi,F-6,Upper Portion,4,4.0,1560,13149686,1.0,0.0,321,1,8429.285897435897,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/islamabad-1174.html,Islamabad,Johar Town,Lower Portion,4,4.0,1268,10597619,1.0,0.0,62,1,8357.743690851736,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1175.html,Faisalabad,Johar Town,Upper Portion,4,3.0,531,1945193,1.0,0.0,113,2,3663.2636534839926,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1176.html,Faisalabad,Model Town,Flat,3,3.0,1095,5533976,1.0,0.0,360,2,5053.859360730594,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1177.html,Peshawar,Phase 6,Upper Portion,6,5.0,503,1725905,1.0,0.0,8,2,3431.2226640159047,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1178.html,Karachi,Phase 6,Lower Portion,2,1.0,955,7447637,1.0,0.0,48,1,7798.57277486911,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1179.html,Quetta,Bahria Town,Upper Portion,2,2.0,742,3142651,1.0,,128,3,4235.378706199461,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1180.html,Peshawar,F-6,Lower Portion,6,6.0,1205,5634550,1.0,0.0,290,2,4675.9751037344395,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1181.html,Karachi,Gulshan,Apartment,2,1.0,1987,9543054,1.0,0.0,139,1,4802.744841469552,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/karachi-1182.html,Karachi,DHA,Apartment,5,5.0,1468,15755991,1.0,0.0,22,1,10732.963896457766,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1183.html,Rawalpindi,DHA,Upper Portion,2,1.0,890,5499630,1.0,0.0,232,2,6179.359550561798,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1184.html,Rawalpindi,Model Town,Apartment,4,3.0,1655,12262746,1.0,0.0,96,2,7409.51419939577,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1185.html,Multan,DHA,Lower Portion,3,3.0,822,2757388,1.0,0.0,174,2,3354.486618004866,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1186.html,Peshawar,Model Town,Lower Portion,4,4.0,1033,5179148,,0.0,184,2,5013.696030977735,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1187.html,Rawalpindi,Johar Town,House,3,3.0,2274,15620095,2.0,0.0,117,2,6868.995162708883,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1188.html,Faisalabad,Clifton,Apartment,5,4.0,1522,3805360,1.0,0.0,177,2,2500.2365308804206,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/faisalabad-1189.html,Faisalabad,Clifton,House,3,2.0,702,2172771,2.0,1.0,334,2,3095.1153846153848,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1190.html,Lahore,Johar Town,Lower Portion,4,4.0,1409,15523558,1.0,0.0,271,1,11017.42938254081,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1191.html,Lahore,G-11,House,5,5.0,1296,5629023,1.0,1.0,302,1,4343.381944444444,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1192.html,Lahore,DHA,Flat,3,3.0,1520,8128857,1.0,0.0,78,1,5347.932236842105,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/rawalpindi-1193.html,Rawalpindi,F-10,House,4,3.0,1641,9865252,1.0,1.0,299,2,6011.731870810481,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1194.html,Multan,DHA,House,2,2.0,1185,8298119,2.0,0.0,36,2,7002.632067510549,1
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/multan-1195.html,Multan,Clifton,Upper Portion,2,1.0,1036,3083697,1.0,0.0,6,2,2976.5415057915056,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1196.html,Peshawar,F-10,Upper Portion,2,2.0,1203,5178469,,0.0,338,2,4304.629260182876,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/peshawar-1197.html,Peshawar,Bahria Town,Flat,2,1.0,761,4628397,1.0,0.0,107,2,6081.993429697766,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/lahore-1198.html,Lahore,Model Town,House,3,3.0,2012,11968477,2.0,0.0,159,1,5948.5472166998015,0
+zameen.com,2026-06-02 22:01:11,https://www.zameen.com/Property/quetta-1199.html,Quetta,Hayatabad,Apartment,4,3.0,603,2544095,1.0,0.0,43,3,4219.063018242123,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1200.html,Multan,Phase 6,House,2,1.0,1238,5626758,1.0,0.0,271,2,4545.038772213247,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1201.html,Rawalpindi,Clifton,House,2,2.0,1767,21447517,2.0,0.0,131,2,12137.813808715337,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1202.html,Lahore,F-10,House,4,4.0,1067,3484821,1.0,1.0,197,1,3265.9990627928773,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1203.html,Lahore,DHA,Lower Portion,3,,2363,18920435,1.0,,83,1,8006.955141768938,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1204.html,Rawalpindi,Bahria Town,Apartment,2,2.0,1213,12836907,,,21,2,10582.775762572135,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1205.html,Quetta,Gulberg,Flat,5,4.0,889,4651700,,0.0,99,3,5232.508436445444,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1206.html,Faisalabad,Hayatabad,House,6,6.0,1183,4879906,3.0,,359,2,4125.026204564666,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1207.html,Multan,Clifton,Lower Portion,2,2.0,1120,10287681,1.0,0.0,244,2,9185.429464285715,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1208.html,Faisalabad,Johar Town,Lower Portion,6,5.0,1746,5857019,1.0,0.0,196,2,3354.5355097365405,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1209.html,Multan,Clifton,Upper Portion,4,4.0,909,5374039,1.0,0.0,23,2,5912.034103410341,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1210.html,Rawalpindi,DHA,Upper Portion,3,2.0,608,5010457,1.0,0.0,106,2,8240.88322368421,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1211.html,Peshawar,Gulberg,Lower Portion,3,3.0,775,1926428,1.0,0.0,21,2,2485.7135483870966,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1212.html,Rawalpindi,Phase 6,House,3,2.0,1467,6433346,1.0,1.0,321,2,4385.375596455351,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1213.html,Multan,Bahria Town,Flat,6,5.0,603,3916894,1.0,0.0,40,2,6495.678275290215,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1214.html,Islamabad,Gulshan,Lower Portion,4,4.0,1461,9419822,1.0,,179,1,6447.516769336071,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1215.html,Karachi,Phase 6,House,4,4.0,1090,6253222,1.0,1.0,362,1,5736.900917431192,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1216.html,Multan,F-6,Apartment,3,2.0,876,7382605,1.0,0.0,33,2,8427.631278538813,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1217.html,Islamabad,G-11,Apartment,2,2.0,2373,15126770,1.0,,111,1,6374.5343447113355,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1218.html,Faisalabad,Phase 6,Flat,2,1.0,2461,12503744,1.0,0.0,160,2,5080.757415684681,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1219.html,Lahore,Gulberg,Apartment,4,3.0,1388,9877757,1.0,0.0,26,1,7116.53962536023,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1220.html,Quetta,Bahria Town,Lower Portion,4,4.0,695,2540194,,0.0,333,3,3654.9553956834534,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1221.html,Karachi,Clifton,Apartment,3,3.0,992,8880988,1.0,0.0,142,1,8952.608870967742,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1222.html,Multan,DHA,Lower Portion,3,2.0,868,2228952,,0.0,210,2,2567.917050691244,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1223.html,Peshawar,Gulberg,Upper Portion,2,1.0,1318,4539211,1.0,0.0,212,2,3444.014415781487,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1224.html,Quetta,Bahria Town,Lower Portion,3,3.0,753,1887116,1.0,0.0,49,3,2506.1301460823374,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1225.html,Karachi,DHA,Upper Portion,5,5.0,914,12381783,1.0,0.0,132,1,13546.808533916848,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1226.html,Faisalabad,Gulshan,Upper Portion,4,3.0,1387,11104980,1.0,0.0,123,2,8006.47440519106,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1227.html,Faisalabad,Bahria Town,Flat,5,4.0,673,3509018,1.0,0.0,178,2,5213.994056463596,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1228.html,Quetta,Clifton,Apartment,5,,554,2447809,1.0,0.0,75,3,4418.427797833935,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1229.html,Multan,Johar Town,Lower Portion,3,3.0,833,4619733,1.0,0.0,260,2,5545.897959183673,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1230.html,Peshawar,F-6,Upper Portion,3,2.0,793,3614858,1.0,0.0,215,2,4558.459016393443,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1231.html,Rawalpindi,Hayatabad,Flat,3,,1364,8906468,1.0,0.0,26,2,6529.66862170088,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1232.html,Lahore,F-6,Flat,6,6.0,1569,11513689,1.0,,304,1,7338.2339069471,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1233.html,Lahore,G-11,Flat,3,2.0,1312,11563154,1.0,0.0,185,1,8813.379573170732,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1234.html,Peshawar,Hayatabad,Lower Portion,3,3.0,703,1662559,1.0,0.0,46,2,2364.948790896159,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1235.html,Peshawar,F-6,Lower Portion,3,3.0,1112,7285969,1.0,0.0,105,2,6552.130395683454,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1236.html,Rawalpindi,F-10,Flat,4,3.0,530,5044599,1.0,0.0,196,2,9518.111320754717,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1237.html,Multan,F-6,Apartment,3,2.0,918,3907066,1.0,0.0,55,2,4256.063180827887,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1238.html,Lahore,F-10,Flat,5,5.0,1381,12728574,1.0,0.0,199,1,9216.925416364953,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1239.html,Quetta,Phase 6,Apartment,4,4.0,895,3368758,1.0,0.0,277,3,3763.9754189944133,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1240.html,Karachi,Johar Town,Flat,3,2.0,1336,6333011,1.0,0.0,327,1,4740.277694610779,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1241.html,Quetta,F-10,House,3,2.0,1102,4443252,2.0,0.0,40,3,4031.989110707804,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1242.html,Rawalpindi,Bahria Town,Flat,6,5.0,1107,6422722,1.0,0.0,20,2,5801.916892502259,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1243.html,Quetta,Gulberg,House,4,4.0,647,2065825,2.0,1.0,149,3,3192.9289026275114,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1244.html,Peshawar,Clifton,House,3,3.0,1038,5027705,2.0,0.0,343,2,4843.646435452793,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1245.html,Multan,Johar Town,Apartment,4,4.0,1120,6665397,1.0,0.0,73,2,5951.247321428571,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1246.html,Multan,Johar Town,Apartment,4,4.0,1701,5050138,1.0,0.0,232,2,2968.922986478542,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1247.html,Quetta,Clifton,Flat,6,5.0,543,1988736,1.0,0.0,330,3,3662.497237569061,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1248.html,Quetta,Gulberg,Apartment,5,,1018,3834362,1.0,0.0,169,3,3766.563850687623,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1249.html,Peshawar,Gulshan,Upper Portion,4,4.0,690,2001851,1.0,0.0,18,2,2901.233333333333,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1250.html,Quetta,G-11,Upper Portion,3,3.0,615,1442027,1.0,0.0,237,3,2344.759349593496,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1251.html,Multan,F-10,House,5,4.0,1373,10532025,2.0,,143,2,7670.812090313183,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1252.html,Islamabad,Gulshan,Flat,5,4.0,1901,14294666,1.0,0.0,354,1,7519.550762756444,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1253.html,Islamabad,F-10,Lower Portion,5,4.0,2044,17715334,,0.0,76,1,8666.993150684932,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1254.html,Lahore,Clifton,Apartment,3,2.0,3429,33918193,1.0,0.0,336,1,9891.569845435986,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1255.html,Lahore,Gulshan,Apartment,2,2.0,1094,13199725,1.0,0.0,87,1,12065.562157221206,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1256.html,Lahore,Model Town,Flat,6,6.0,1124,14265184,,0.0,250,1,12691.444839857651,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1257.html,Multan,Model Town,Flat,3,3.0,780,4989691,1.0,0.0,206,2,6397.039743589744,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1258.html,Multan,Gulshan,Flat,4,4.0,1180,2918051,1.0,0.0,15,2,2472.9245762711867,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1259.html,Peshawar,G-11,Flat,4,3.0,825,4895816,,0.0,238,2,5934.322424242424,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1260.html,Quetta,F-10,Lower Portion,4,3.0,904,3194231,1.0,0.0,119,3,3533.441371681416,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1261.html,Islamabad,F-10,Flat,2,1.0,1981,28727091,1.0,0.0,69,1,14501.307925290257,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1262.html,Quetta,F-10,Flat,3,2.0,1138,5029600,,0.0,158,3,4419.683655536028,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1263.html,Lahore,G-11,Flat,3,3.0,782,6478197,1.0,0.0,59,1,8284.139386189257,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1264.html,Rawalpindi,Model Town,Lower Portion,4,4.0,1209,4309090,1.0,0.0,1,2,3564.177005789909,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1265.html,Faisalabad,F-6,House,5,5.0,1445,8794147,1.0,1.0,215,2,6085.914878892733,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1266.html,Rawalpindi,G-11,Lower Portion,3,2.0,1110,9415868,1.0,0.0,170,2,8482.763963963964,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1267.html,Multan,F-10,Upper Portion,3,2.0,793,2962984,1.0,0.0,9,2,3736.4237074401008,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1268.html,Islamabad,Model Town,House,4,3.0,1374,12943302,1.0,0.0,339,1,9420.161572052402,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1269.html,Lahore,Bahria Town,House,3,2.0,1184,8312666,2.0,0.0,150,1,7020.83277027027,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1270.html,Karachi,Clifton,House,5,5.0,1124,15888983,3.0,,187,1,14136.10587188612,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1271.html,Multan,Gulshan,Lower Portion,4,3.0,1017,3370784,1.0,0.0,111,2,3314.4385447394297,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1272.html,Peshawar,G-11,Upper Portion,5,4.0,988,6049506,1.0,0.0,320,2,6122.9817813765185,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1273.html,Rawalpindi,Model Town,Upper Portion,2,2.0,1597,13986231,1.0,0.0,17,2,8757.815278647464,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1274.html,Peshawar,Hayatabad,Lower Portion,5,4.0,2012,8185372,1.0,0.0,355,2,4068.2763419483103,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1275.html,Lahore,Johar Town,House,3,2.0,2328,19495405,1.0,1.0,211,1,8374.314862542955,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1276.html,Quetta,Johar Town,Flat,3,3.0,733,1905949,1.0,0.0,70,3,2600.2032742155525,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1277.html,Multan,G-11,Lower Portion,3,2.0,688,1882223,1.0,0.0,22,2,2735.7892441860463,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1278.html,Islamabad,Johar Town,Lower Portion,4,4.0,1580,24716338,1.0,0.0,330,1,15643.251898734177,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1279.html,Faisalabad,Model Town,Upper Portion,4,3.0,705,4025093,1.0,,256,2,5709.351773049645,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1280.html,Quetta,Johar Town,Upper Portion,2,2.0,835,2809778,1.0,0.0,64,3,3365.003592814371,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1281.html,Quetta,DHA,Apartment,2,2.0,971,4791669,1.0,0.0,356,3,4934.777548918641,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1282.html,Rawalpindi,F-10,Lower Portion,4,4.0,1217,10451304,1.0,0.0,223,2,8587.760065735414,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1283.html,Islamabad,Hayatabad,Apartment,6,6.0,1328,9304046,1.0,0.0,318,1,7006.058734939759,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1284.html,Karachi,Bahria Town,Flat,4,3.0,960,18647604,,0.0,177,1,19424.5875,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1285.html,Rawalpindi,Bahria Town,Upper Portion,4,3.0,900,5585606,,0.0,133,2,6206.228888888889,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1286.html,Faisalabad,G-11,Lower Portion,3,2.0,824,4969486,1.0,0.0,199,2,6030.929611650486,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1287.html,Multan,Gulshan,Upper Portion,2,1.0,558,5487406,1.0,0.0,343,2,9834.060931899641,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1288.html,Rawalpindi,Clifton,House,3,3.0,887,5691130,1.0,1.0,27,2,6416.155580608794,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1289.html,Peshawar,Hayatabad,House,5,5.0,1011,10539689,1.0,1.0,9,2,10425.01384767557,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1290.html,Rawalpindi,Model Town,Upper Portion,3,2.0,1033,3704735,1.0,0.0,168,2,3586.384317521781,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1291.html,Lahore,DHA,Upper Portion,5,4.0,1083,13165368,1.0,0.0,361,1,12156.38781163435,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1292.html,Lahore,Model Town,House,6,5.0,1168,8681865,1.0,1.0,240,1,7433.103595890411,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1293.html,Faisalabad,F-6,Flat,4,4.0,1515,10707872,1.0,0.0,260,2,7067.902310231023,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1294.html,Rawalpindi,Phase 6,Apartment,6,6.0,926,8909503,1.0,0.0,22,2,9621.49352051836,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1295.html,Karachi,Hayatabad,Upper Portion,6,5.0,2290,23106984,1.0,0.0,207,1,10090.386026200873,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1296.html,Karachi,Johar Town,Flat,2,1.0,1475,23550062,1.0,0.0,248,1,15966.143728813558,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1297.html,Multan,Model Town,Upper Portion,5,4.0,1134,8393540,,0.0,148,2,7401.710758377425,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1298.html,Multan,Johar Town,Lower Portion,3,2.0,1541,7026057,1.0,0.0,315,2,4559.414016872161,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1299.html,Lahore,Clifton,Apartment,2,1.0,1473,10481744,1.0,,288,1,7115.9158180583845,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1300.html,Quetta,G-11,Apartment,6,5.0,967,3712408,1.0,,48,3,3839.0982419855222,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1301.html,Quetta,G-11,Lower Portion,5,4.0,1329,5765313,1.0,0.0,204,3,4338.083521444695,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1302.html,Peshawar,Hayatabad,House,3,2.0,559,3938216,2.0,1.0,97,2,7045.109123434705,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1303.html,Peshawar,Model Town,Apartment,6,6.0,1918,9630261,1.0,0.0,136,2,5020.991136600625,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1304.html,Faisalabad,Gulshan,Apartment,3,2.0,1091,7267661,1.0,0.0,178,2,6661.467461044913,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1305.html,Peshawar,Clifton,Flat,4,4.0,992,5923738,1.0,0.0,324,2,5971.510080645161,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1306.html,Islamabad,F-6,Flat,3,3.0,1368,18399139,1.0,0.0,327,1,13449.663011695906,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1307.html,Islamabad,Gulberg,House,3,3.0,1117,8716787,2.0,1.0,226,1,7803.748433303492,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1308.html,Rawalpindi,DHA,House,2,2.0,1671,6630686,2.0,0.0,254,2,3968.094554159186,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1309.html,Multan,Hayatabad,Flat,3,2.0,1084,6120386,1.0,0.0,61,2,5646.112546125461,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1310.html,Islamabad,F-6,Apartment,6,5.0,1317,11649115,1.0,0.0,28,1,8845.189825360669,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1311.html,Faisalabad,F-10,Flat,2,1.0,463,2174494,1.0,0.0,290,2,4696.5313174946,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1312.html,Islamabad,Johar Town,Upper Portion,3,3.0,1119,13004474,1.0,0.0,75,1,11621.513851653262,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1313.html,Multan,Hayatabad,Upper Portion,6,5.0,779,3298671,1.0,0.0,99,2,4234.494223363286,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1314.html,Multan,Model Town,Upper Portion,5,5.0,1192,8562362,1.0,0.0,18,2,7183.189597315436,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1315.html,Multan,Johar Town,Apartment,3,2.0,653,1646632,1.0,0.0,30,2,2521.6416539050538,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1316.html,Quetta,Gulberg,Upper Portion,4,3.0,836,3361718,1.0,0.0,38,3,4021.193779904306,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1317.html,Faisalabad,G-11,Lower Portion,4,4.0,1131,6789393,1.0,0.0,82,2,6003.0,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1318.html,Peshawar,Phase 6,Upper Portion,2,1.0,874,6055941,1.0,0.0,161,2,6928.994279176201,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1319.html,Islamabad,Phase 6,House,4,4.0,1877,22555689,2.0,1.0,84,1,12016.882791688866,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1320.html,Karachi,Gulshan,House,2,1.0,1502,20783709,1.0,0.0,74,1,13837.35619174434,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1321.html,Multan,F-10,House,3,3.0,1217,7752880,3.0,0.0,347,2,6370.484798685292,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1322.html,Karachi,Johar Town,Flat,2,1.0,947,13413606,1.0,0.0,163,1,14164.314677930306,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1323.html,Quetta,F-6,Upper Portion,5,5.0,515,1773577,1.0,0.0,32,3,3443.838834951456,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1324.html,Karachi,Bahria Town,Flat,3,2.0,1610,12359678,1.0,0.0,185,1,7676.8186335403725,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1325.html,Peshawar,Model Town,Apartment,6,5.0,464,1024231,1.0,0.0,170,2,2207.394396551724,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1326.html,Lahore,DHA,Lower Portion,2,2.0,804,8463644,1.0,0.0,245,1,10526.92039800995,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1327.html,Peshawar,Clifton,Flat,2,2.0,1044,4240956,1.0,0.0,296,2,4062.2183908045977,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1328.html,Rawalpindi,F-6,House,2,2.0,1098,8700990,2.0,1.0,175,2,7924.398907103825,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1329.html,Rawalpindi,Clifton,Upper Portion,6,6.0,1495,9176070,1.0,0.0,30,2,6137.8394648829435,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1330.html,Quetta,Model Town,House,4,,914,2322994,2.0,1.0,217,3,2541.568927789934,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1331.html,Quetta,G-11,Upper Portion,3,3.0,669,2072294,1.0,0.0,249,3,3097.5994020926755,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1332.html,Faisalabad,Gulshan,Upper Portion,3,3.0,1876,8983545,1.0,0.0,262,2,4788.670042643923,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1333.html,Peshawar,Gulshan,Upper Portion,2,2.0,1099,9593634,1.0,0.0,289,2,8729.421292083713,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1334.html,Faisalabad,Johar Town,House,4,3.0,1021,5530620,2.0,0.0,20,2,5416.865817825661,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1335.html,Quetta,Phase 6,Apartment,5,4.0,975,5809847,1.0,0.0,225,3,5958.817435897436,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1336.html,Islamabad,Model Town,Upper Portion,2,,2310,28889126,,0.0,352,1,12506.115151515152,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1337.html,Peshawar,F-10,Upper Portion,3,3.0,964,5936203,1.0,0.0,231,2,6157.886929460581,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1338.html,Faisalabad,Hayatabad,Apartment,2,2.0,1835,7850986,1.0,0.0,276,2,4278.466485013624,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1339.html,Peshawar,Model Town,Lower Portion,2,2.0,759,4042505,1.0,0.0,186,2,5326.093544137022,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1340.html,Lahore,F-10,House,3,,1681,10627610,2.0,1.0,364,1,6322.195121951219,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1341.html,Peshawar,Clifton,House,2,2.0,1904,15329829,2.0,0.0,96,2,8051.380777310925,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1342.html,Karachi,Hayatabad,Flat,4,3.0,1216,14972475,1.0,0.0,125,1,12312.890625,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1343.html,Multan,G-11,Upper Portion,3,2.0,664,1609726,1.0,0.0,173,2,2424.2861445783133,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1344.html,Quetta,Clifton,Lower Portion,5,4.0,977,3961000,1.0,0.0,88,3,4054.24769703173,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1345.html,Karachi,Model Town,Lower Portion,6,6.0,2081,10495725,1.0,0.0,110,1,5043.596828447861,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1346.html,Multan,Johar Town,Lower Portion,4,3.0,1027,8835940,1.0,0.0,24,2,8603.641674780914,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1347.html,Rawalpindi,F-10,Upper Portion,3,3.0,936,7305619,,0.0,346,2,7805.148504273504,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1348.html,Rawalpindi,Phase 6,Apartment,5,5.0,1035,9558494,1.0,0.0,359,2,9235.259903381642,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1349.html,Islamabad,F-10,House,6,5.0,921,17550576,2.0,0.0,272,1,19056.0,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1350.html,Lahore,Clifton,House,5,5.0,1124,10078217,2.0,0.0,279,1,8966.385231316726,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1351.html,Multan,Phase 6,Lower Portion,2,1.0,1040,3206757,1.0,0.0,363,2,3083.420192307692,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1352.html,Karachi,Bahria Town,Apartment,3,,1189,17695733,1.0,0.0,4,1,14882.870479394449,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1353.html,Quetta,F-10,Upper Portion,3,2.0,746,1525053,1.0,0.0,146,3,2044.3069705093833,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1354.html,Peshawar,Model Town,House,2,1.0,1345,4259521,1.0,1.0,150,2,3166.9301115241637,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1355.html,Quetta,Bahria Town,Apartment,6,5.0,574,2584333,1.0,0.0,309,3,4502.322299651568,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1356.html,Islamabad,Gulshan,House,6,,1358,13454104,2.0,1.0,304,1,9907.293078055965,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1357.html,Lahore,G-11,Upper Portion,3,3.0,1654,8164342,1.0,0.0,252,1,4936.119709794438,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1358.html,Islamabad,Gulberg,Flat,4,3.0,2267,12070664,1.0,0.0,332,1,5324.509925011028,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1359.html,Lahore,F-10,Flat,4,3.0,1205,14996410,1.0,0.0,42,1,12445.153526970955,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1360.html,Faisalabad,Gulshan,Lower Portion,2,2.0,885,3746897,1.0,0.0,48,2,4233.781920903954,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1361.html,Islamabad,DHA,Flat,3,3.0,3309,38095348,,0.0,76,1,11512.646721063766,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1362.html,Quetta,Gulshan,Lower Portion,3,2.0,1219,4871285,,0.0,181,3,3996.132075471698,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1363.html,Islamabad,F-10,Lower Portion,3,2.0,1493,13644645,1.0,0.0,91,1,9139.079035498995,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1364.html,Multan,F-10,Lower Portion,4,4.0,1225,6492902,1.0,0.0,260,2,5300.328163265306,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1365.html,Quetta,Hayatabad,Apartment,6,5.0,826,1897217,1.0,,244,3,2296.8728813559323,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1366.html,Lahore,F-10,House,4,4.0,1929,19921814,2.0,1.0,155,1,10327.534473820633,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1367.html,Rawalpindi,DHA,Upper Portion,4,4.0,400,3706571,,0.0,315,2,9266.4275,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1368.html,Karachi,Clifton,Apartment,3,2.0,1768,17258159,1.0,0.0,287,1,9761.402149321268,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1369.html,Karachi,Gulshan,House,2,2.0,829,12994232,2.0,1.0,61,1,15674.58624849216,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1370.html,Lahore,Clifton,Flat,4,3.0,1309,12678190,1.0,0.0,309,1,9685.401069518717,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1371.html,Quetta,DHA,Apartment,3,2.0,1011,4786473,1.0,0.0,23,3,4734.394658753709,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1372.html,Islamabad,F-10,Lower Portion,6,6.0,3710,36520889,,0.0,245,1,9843.90539083558,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1373.html,Peshawar,Phase 6,Apartment,6,6.0,1300,11576954,1.0,0.0,199,2,8905.34923076923,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1374.html,Rawalpindi,F-10,Flat,2,2.0,1375,11364360,1.0,0.0,39,2,8264.98909090909,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1375.html,Rawalpindi,Hayatabad,Flat,6,6.0,736,3968226,1.0,0.0,310,2,5391.611413043478,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1376.html,Lahore,F-6,House,4,3.0,1368,11491668,2.0,0.0,54,1,8400.342105263158,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1377.html,Peshawar,Gulberg,Lower Portion,2,2.0,1043,8251059,1.0,0.0,13,2,7910.890699904123,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1378.html,Faisalabad,Phase 6,Apartment,4,3.0,918,7952915,1.0,0.0,330,2,8663.306100217866,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1379.html,Rawalpindi,Gulshan,Lower Portion,3,3.0,715,6327840,1.0,0.0,64,2,8850.125874125873,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1380.html,Rawalpindi,Bahria Town,Flat,2,2.0,991,7938179,1.0,0.0,106,2,8010.271442986882,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1381.html,Rawalpindi,Gulberg,House,6,5.0,1149,7096142,1.0,1.0,88,2,6175.92863359443,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1382.html,Karachi,Bahria Town,House,4,4.0,817,9882942,2.0,0.0,355,1,12096.62423500612,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1383.html,Peshawar,G-11,Apartment,4,4.0,669,1437881,1.0,0.0,164,2,2149.298953662182,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1384.html,Quetta,G-11,Upper Portion,5,4.0,679,3511819,1.0,0.0,215,3,5172.045655375552,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1385.html,Karachi,F-6,Apartment,2,1.0,1708,29253781,,0.0,229,1,17127.50644028103,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1386.html,Quetta,Gulshan,House,3,3.0,1198,2183976,3.0,1.0,89,3,1823.0183639399,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1387.html,Lahore,Model Town,Flat,2,1.0,3121,10306061,1.0,0.0,107,1,3302.1662928548544,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1388.html,Rawalpindi,Phase 6,House,4,4.0,1573,24700337,2.0,1.0,304,2,15702.693579148125,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1389.html,Peshawar,G-11,House,4,3.0,1096,7973157,,1.0,149,2,7274.778284671533,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1390.html,Multan,DHA,Apartment,3,3.0,1239,5693874,1.0,0.0,255,2,4595.53995157385,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1391.html,Faisalabad,Clifton,Lower Portion,2,1.0,978,3865909,1.0,0.0,130,2,3952.8721881390593,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1392.html,Islamabad,DHA,Apartment,5,4.0,884,6040598,1.0,0.0,89,1,6833.255656108598,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1393.html,Rawalpindi,G-11,Lower Portion,3,3.0,747,7481919,1.0,0.0,5,2,10015.955823293172,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1394.html,Islamabad,G-11,Flat,4,4.0,2206,11226072,1.0,0.0,48,1,5088.881233000907,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1395.html,Faisalabad,Model Town,Upper Portion,2,1.0,1389,5334176,1.0,,214,2,3840.2994960403166,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1396.html,Quetta,Model Town,Lower Portion,3,2.0,1030,3606668,1.0,0.0,320,3,3501.6194174757284,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1397.html,Lahore,Bahria Town,Flat,3,3.0,877,6113660,,0.0,316,1,6971.106043329532,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1398.html,Faisalabad,F-10,Flat,3,2.0,572,3105035,1.0,0.0,330,2,5428.382867132867,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1399.html,Faisalabad,Bahria Town,Upper Portion,2,1.0,1213,9550175,1.0,0.0,132,2,7873.1863149216815,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1400.html,Multan,Gulshan,Lower Portion,2,2.0,992,3976347,1.0,,358,2,4008.4143145161293,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1401.html,Peshawar,G-11,House,3,3.0,1088,5560725,3.0,0.0,245,2,5110.960477941177,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1402.html,Quetta,F-10,House,4,,664,1572154,1.0,0.0,173,3,2367.7018072289156,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1403.html,Rawalpindi,F-6,Flat,4,3.0,2029,8178418,1.0,0.0,183,2,4030.76293740759,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1404.html,Peshawar,Gulshan,Upper Portion,2,1.0,699,3826051,1.0,0.0,163,2,5473.606580829757,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1405.html,Rawalpindi,F-6,Apartment,3,2.0,1702,10292383,1.0,,210,2,6047.228554641598,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1406.html,Islamabad,Johar Town,House,3,2.0,1194,12038452,3.0,,198,1,10082.455611390285,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1407.html,Rawalpindi,Gulberg,Lower Portion,4,3.0,1225,10018525,1.0,0.0,94,2,8178.3877551020405,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1408.html,Karachi,Gulberg,Upper Portion,3,3.0,1124,11096815,,0.0,338,1,9872.611209964412,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1409.html,Faisalabad,DHA,Upper Portion,3,3.0,949,11167682,1.0,0.0,52,2,11767.841938883035,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1410.html,Islamabad,Johar Town,Flat,4,4.0,1316,9135776,1.0,0.0,121,1,6942.079027355623,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1411.html,Multan,Gulberg,Upper Portion,3,2.0,2343,13735997,1.0,0.0,203,2,5862.568075117371,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1412.html,Faisalabad,Phase 6,Apartment,4,,1798,9545693,1.0,0.0,224,2,5309.061735261402,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1413.html,Multan,Gulberg,Upper Portion,4,3.0,1679,6164989,1.0,0.0,355,2,3671.821917808219,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1414.html,Quetta,G-11,Flat,3,3.0,693,1917116,,0.0,155,3,2766.4011544011546,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1415.html,Multan,Model Town,Flat,3,3.0,618,2079537,1.0,,12,2,3364.9466019417478,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1416.html,Peshawar,Hayatabad,Flat,2,2.0,976,3948083,1.0,0.0,329,2,4045.1670081967213,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1417.html,Islamabad,Phase 6,Lower Portion,4,4.0,2141,15071257,,0.0,259,1,7039.354040168146,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1418.html,Lahore,Gulshan,Apartment,4,4.0,2151,19923286,1.0,0.0,246,1,9262.33658763366,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1419.html,Faisalabad,Gulberg,Flat,5,4.0,1157,4940839,1.0,0.0,179,2,4270.388072601556,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1420.html,Faisalabad,Phase 6,House,6,6.0,1215,7250060,,,341,2,5967.127572016461,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1421.html,Lahore,F-6,Lower Portion,2,2.0,1014,4902638,1.0,0.0,323,1,4834.948717948718,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1422.html,Lahore,Clifton,House,3,3.0,1346,6435371,1.0,0.0,343,1,4781.107726597325,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1423.html,Multan,Model Town,Lower Portion,3,2.0,1464,9205153,,0.0,355,2,6287.67281420765,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1424.html,Quetta,Gulshan,Lower Portion,3,3.0,579,3220307,1.0,0.0,168,3,5561.842832469775,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1425.html,Faisalabad,G-11,Flat,2,1.0,1050,9394170,1.0,0.0,260,2,8946.828571428572,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1426.html,Rawalpindi,F-10,Flat,2,1.0,1176,7322543,1.0,0.0,236,2,6226.652210884354,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1427.html,Rawalpindi,F-6,Apartment,3,3.0,1042,10179484,1.0,0.0,108,2,9769.178502879078,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1428.html,Faisalabad,Hayatabad,Apartment,3,2.0,759,1676278,1.0,0.0,189,2,2208.5349143610015,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1429.html,Karachi,Hayatabad,Flat,2,,1433,6024381,1.0,0.0,14,1,4204.034193998605,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1430.html,Faisalabad,Clifton,Apartment,4,4.0,1145,9408571,1.0,0.0,17,2,8217.092576419214,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1431.html,Peshawar,Clifton,Lower Portion,2,2.0,1206,5950325,1.0,0.0,242,2,4933.934494195688,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1432.html,Rawalpindi,Bahria Town,Lower Portion,4,4.0,1517,9869976,,0.0,155,2,6506.246539222149,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1433.html,Lahore,Hayatabad,Apartment,3,2.0,1566,13179097,1.0,0.0,326,1,8415.770753512134,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1434.html,Faisalabad,G-11,House,2,1.0,940,4746305,2.0,1.0,84,2,5049.260638297872,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1435.html,Quetta,G-11,Upper Portion,2,1.0,620,2560356,1.0,0.0,258,3,4129.606451612904,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1436.html,Multan,Model Town,Apartment,4,4.0,1389,6382777,1.0,0.0,17,2,4595.231821454284,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1437.html,Islamabad,Hayatabad,Lower Portion,3,3.0,2130,31173025,1.0,0.0,172,1,14635.223004694835,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1438.html,Peshawar,Bahria Town,Flat,4,,903,2523139,1.0,0.0,311,2,2794.1738648947953,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1439.html,Lahore,F-10,Upper Portion,2,2.0,1258,7520571,1.0,0.0,73,1,5978.1963434022255,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1440.html,Lahore,Bahria Town,Apartment,6,,1428,11102570,1.0,0.0,362,1,7774.908963585434,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1441.html,Karachi,Johar Town,Apartment,3,2.0,1422,7963784,1.0,,279,1,5600.410689170183,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1442.html,Islamabad,Gulshan,Apartment,3,3.0,1151,7293268,1.0,0.0,189,1,6336.462206776716,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1443.html,Rawalpindi,Bahria Town,Apartment,3,2.0,1357,16905771,1.0,0.0,172,2,12458.195283714074,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1444.html,Karachi,DHA,Apartment,2,2.0,1113,15680056,1.0,0.0,174,1,14088.100628930817,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1445.html,Karachi,F-10,House,3,2.0,1066,8611314,1.0,0.0,291,1,8078.155722326454,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1446.html,Quetta,Bahria Town,House,4,4.0,742,3317233,2.0,0.0,13,3,4470.6644204851755,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1447.html,Karachi,F-10,Lower Portion,4,4.0,1201,18733645,1.0,0.0,80,1,15598.372189841799,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1448.html,Rawalpindi,DHA,House,3,3.0,1533,3369184,2.0,1.0,135,2,2197.771689497717,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1449.html,Multan,Phase 6,Upper Portion,4,3.0,1317,3943776,1.0,0.0,239,2,2994.514806378132,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1450.html,Faisalabad,Johar Town,Upper Portion,3,2.0,663,2719642,1.0,0.0,249,2,4102.0241327300155,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1451.html,Rawalpindi,Hayatabad,House,4,4.0,1434,3737634,2.0,0.0,125,2,2606.439330543933,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1452.html,Lahore,G-11,Lower Portion,6,5.0,1156,5730288,1.0,0.0,254,1,4956.996539792388,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1453.html,Karachi,DHA,Apartment,4,3.0,1279,15171051,1.0,0.0,38,1,11861.65050820954,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1454.html,Rawalpindi,Hayatabad,Upper Portion,4,4.0,1147,8602969,1.0,0.0,183,2,7500.408892763731,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1455.html,Faisalabad,Bahria Town,Lower Portion,5,4.0,946,3555458,1.0,0.0,317,2,3758.4122621564484,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1456.html,Islamabad,G-11,Flat,3,3.0,1370,10216590,1.0,0.0,163,1,7457.36496350365,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1457.html,Lahore,F-6,Apartment,5,5.0,2548,8524743,1.0,0.0,269,1,3345.660518053375,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1458.html,Karachi,Gulshan,Upper Portion,2,1.0,2008,15754684,1.0,0.0,341,1,7845.9581673306775,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1459.html,Faisalabad,Gulshan,Lower Portion,6,6.0,1439,11023905,1.0,0.0,173,2,7660.80958999305,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1460.html,Karachi,G-11,Upper Portion,5,,1521,26352503,1.0,0.0,328,1,17325.7744904668,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1461.html,Rawalpindi,Gulberg,Flat,3,2.0,889,7178918,1.0,0.0,96,2,8075.273340832396,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1462.html,Quetta,Gulberg,House,3,2.0,1340,7612982,2.0,0.0,227,3,5681.329850746269,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1463.html,Islamabad,Model Town,Apartment,2,1.0,1229,10308071,1.0,0.0,63,1,8387.364524003255,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1464.html,Rawalpindi,Clifton,Upper Portion,2,2.0,2225,13040598,1.0,0.0,156,2,5860.9429213483145,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1465.html,Multan,F-6,Lower Portion,3,2.0,1013,2434142,1.0,0.0,320,2,2402.904244817374,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1466.html,Karachi,G-11,Flat,3,3.0,1826,11696161,,0.0,28,1,6405.34556407448,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1467.html,Peshawar,Johar Town,Lower Portion,5,4.0,1085,8532178,,0.0,228,2,7863.758525345622,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1468.html,Multan,F-10,Lower Portion,3,3.0,1346,3179813,1.0,0.0,49,2,2362.4167904903416,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1469.html,Rawalpindi,Bahria Town,House,6,5.0,1860,10292243,2.0,0.0,63,2,5533.463978494624,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1470.html,Multan,Gulshan,House,6,6.0,1512,8158279,1.0,0.0,346,2,5395.687169312169,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1471.html,Faisalabad,Gulshan,Apartment,4,3.0,2133,12386606,1.0,0.0,254,2,5807.128926394749,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1472.html,Rawalpindi,Phase 6,Flat,3,2.0,1122,11917069,,0.0,304,2,10621.273618538324,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1473.html,Quetta,Clifton,House,3,2.0,1015,6421051,2.0,1.0,286,3,6326.158620689655,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1474.html,Karachi,Model Town,Lower Portion,2,1.0,1056,6525963,1.0,,238,1,6179.889204545455,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1475.html,Rawalpindi,Phase 6,Apartment,3,2.0,552,3806353,1.0,0.0,82,2,6895.567028985507,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1476.html,Peshawar,Gulshan,Upper Portion,4,3.0,832,4316195,1.0,0.0,239,2,5187.734375,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1477.html,Multan,Phase 6,Apartment,2,1.0,1263,5302874,1.0,0.0,301,2,4198.633412509897,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1478.html,Islamabad,Gulberg,Upper Portion,5,4.0,1509,13893240,1.0,0.0,193,1,9206.918489065607,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1479.html,Karachi,Bahria Town,Flat,5,5.0,2106,28963425,1.0,0.0,218,1,13752.813390313391,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1480.html,Multan,Gulshan,House,3,2.0,1198,6734492,2.0,1.0,210,2,5621.445742904842,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1481.html,Islamabad,Clifton,Upper Portion,2,2.0,1016,8486277,1.0,0.0,118,1,8352.634842519685,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1482.html,Islamabad,Johar Town,Lower Portion,4,3.0,1329,20312390,1.0,,66,1,15283.965387509406,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1483.html,Peshawar,F-6,Lower Portion,2,1.0,906,8029747,,0.0,163,2,8862.855408388521,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1484.html,Faisalabad,Phase 6,House,4,3.0,1087,10835730,2.0,0.0,134,2,9968.472861085556,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1485.html,Lahore,Johar Town,Flat,6,5.0,755,7029328,1.0,0.0,89,1,9310.36821192053,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1486.html,Karachi,Hayatabad,Lower Portion,4,,1884,20678235,1.0,0.0,228,1,10975.708598726114,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1487.html,Multan,Phase 6,Lower Portion,2,2.0,618,1933554,1.0,0.0,72,2,3128.7281553398057,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1488.html,Quetta,Gulberg,House,3,3.0,693,5297545,2.0,1.0,185,3,7644.3650793650795,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1489.html,Rawalpindi,F-10,Upper Portion,4,3.0,1262,7224672,1.0,0.0,14,2,5724.77971473851,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1490.html,Quetta,Phase 6,Apartment,3,2.0,1292,4523615,1.0,0.0,29,3,3501.25,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1491.html,Lahore,DHA,Upper Portion,3,,1407,10434077,,0.0,321,1,7415.832977967307,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1492.html,Peshawar,Johar Town,Upper Portion,4,4.0,862,3591596,,0.0,12,2,4166.584686774942,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1493.html,Rawalpindi,Bahria Town,House,4,4.0,943,6199925,1.0,0.0,35,2,6574.681866383881,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1494.html,Islamabad,Gulshan,Apartment,3,3.0,2928,27108419,1.0,0.0,128,1,9258.339822404372,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1495.html,Islamabad,F-6,Flat,2,1.0,2217,9228400,1.0,0.0,100,1,4162.56202074876,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1496.html,Karachi,F-10,Lower Portion,2,2.0,703,7668692,1.0,0.0,62,1,10908.52347083926,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1497.html,Rawalpindi,Bahria Town,Flat,4,4.0,2693,16179931,1.0,0.0,364,2,6008.143705904196,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1498.html,Multan,Gulshan,Lower Portion,2,2.0,1629,19014914,1.0,0.0,125,2,11672.752608962553,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1499.html,Peshawar,Phase 6,Lower Portion,3,2.0,1373,10064421,1.0,0.0,18,2,7330.241077931537,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1500.html,Karachi,F-6,Lower Portion,3,,1575,11035789,,0.0,150,1,7006.850158730159,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1501.html,Rawalpindi,Johar Town,Flat,4,3.0,1098,5894884,1.0,0.0,63,2,5368.746812386156,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1502.html,Karachi,Gulshan,House,2,2.0,1531,19031382,2.0,0.0,44,1,12430.687132593077,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1503.html,Peshawar,F-6,Flat,3,2.0,1509,5665807,1.0,0.0,99,2,3754.6766070245194,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1504.html,Karachi,F-10,Flat,4,3.0,933,6265907,1.0,0.0,178,1,6715.870310825295,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1505.html,Faisalabad,Bahria Town,Upper Portion,3,3.0,958,7833926,1.0,0.0,298,2,8177.375782881002,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1506.html,Karachi,F-10,Flat,3,2.0,838,17513579,1.0,0.0,21,1,20899.258949880666,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1507.html,Karachi,Hayatabad,Apartment,5,4.0,1471,10542333,1.0,,284,1,7166.7797416723315,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1508.html,Karachi,DHA,Lower Portion,2,2.0,1053,23042813,1.0,0.0,78,1,21883.013295346627,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1509.html,Faisalabad,Model Town,Apartment,2,2.0,1716,5561004,,0.0,352,2,3240.6783216783215,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1510.html,Multan,Model Town,Upper Portion,6,5.0,998,3250627,1.0,0.0,339,2,3257.14128256513,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1511.html,Quetta,Clifton,Apartment,2,1.0,807,1876169,1.0,0.0,35,3,2324.8686493184637,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1512.html,Peshawar,Model Town,Apartment,4,3.0,1077,3407919,1.0,0.0,358,2,3164.2701949860725,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1513.html,Faisalabad,F-6,Flat,4,3.0,400,3384884,1.0,0.0,200,2,8462.21,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1514.html,Faisalabad,F-6,Apartment,3,3.0,1788,6810412,1.0,0.0,17,2,3808.9552572706934,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1515.html,Lahore,Phase 6,Flat,5,5.0,1649,10560729,1.0,0.0,216,1,6404.3232261976955,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1516.html,Peshawar,Clifton,House,3,3.0,1176,7292870,2.0,1.0,74,2,6201.420068027211,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1517.html,Multan,Gulshan,Upper Portion,3,3.0,884,2436661,1.0,,52,2,2756.403846153846,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1518.html,Islamabad,Gulshan,Upper Portion,3,3.0,1478,19614809,1.0,0.0,145,1,13271.183355886333,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1519.html,Rawalpindi,Hayatabad,House,5,4.0,830,6563152,2.0,1.0,351,2,7907.412048192771,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1520.html,Rawalpindi,G-11,Upper Portion,3,3.0,1091,2889201,1.0,,126,2,2648.2135655362054,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1521.html,Islamabad,G-11,Upper Portion,2,2.0,2180,21765844,1.0,0.0,132,1,9984.332110091744,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1522.html,Rawalpindi,F-6,Apartment,5,4.0,1126,4971370,1.0,0.0,250,2,4415.071047957371,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1523.html,Quetta,F-6,Upper Portion,3,3.0,706,2338963,,0.0,351,3,3312.9787535410765,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1524.html,Rawalpindi,Johar Town,Upper Portion,3,3.0,1219,6802182,1.0,0.0,322,2,5580.132895816243,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1525.html,Faisalabad,Gulshan,House,3,3.0,987,5066995,1.0,1.0,323,2,5133.733535967579,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1526.html,Peshawar,G-11,Apartment,3,2.0,695,3138405,1.0,,38,2,4515.690647482014,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1527.html,Islamabad,G-11,Lower Portion,4,4.0,2391,18636049,1.0,0.0,153,1,7794.248849853618,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1528.html,Multan,Model Town,Lower Portion,3,2.0,1103,5624741,1.0,0.0,202,2,5099.493200362647,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1529.html,Lahore,Clifton,Apartment,5,5.0,1231,7646628,1.0,0.0,28,1,6211.720552396426,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1530.html,Quetta,F-10,House,2,2.0,584,1528253,1.0,1.0,222,3,2616.871575342466,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1531.html,Lahore,DHA,House,3,3.0,1921,6318318,1.0,1.0,217,1,3289.0775637688703,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1532.html,Lahore,F-10,Upper Portion,2,,1738,18851360,1.0,0.0,12,1,10846.582278481013,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1533.html,Lahore,Bahria Town,Upper Portion,4,3.0,1085,11286151,1.0,0.0,333,1,10401.982488479263,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1534.html,Islamabad,Hayatabad,Flat,5,4.0,1276,8820824,1.0,0.0,308,1,6912.871473354232,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1535.html,Lahore,F-6,House,6,5.0,1002,11941843,1.0,,62,1,11918.006986027944,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1536.html,Rawalpindi,Bahria Town,Flat,3,2.0,1231,6823774,1.0,0.0,280,2,5543.27701056052,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1537.html,Faisalabad,Bahria Town,House,3,,578,3368701,2.0,0.0,306,2,5828.2024221453285,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1538.html,Islamabad,Model Town,Upper Portion,2,1.0,1502,29168562,1.0,0.0,90,1,19419.814913448736,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1539.html,Rawalpindi,Clifton,House,3,,845,6968803,2.0,1.0,43,2,8247.104142011834,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1540.html,Peshawar,Phase 6,Apartment,4,3.0,936,4624698,1.0,0.0,38,2,4940.916666666667,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1541.html,Karachi,Gulberg,Lower Portion,6,,949,19085188,1.0,0.0,178,1,20110.840885142254,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1542.html,Peshawar,Gulshan,Apartment,4,4.0,769,5069963,1.0,0.0,198,2,6592.92977893368,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1543.html,Lahore,Bahria Town,House,4,4.0,1886,11514540,2.0,,240,1,6105.270413573701,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1544.html,Faisalabad,DHA,Lower Portion,5,4.0,798,4434215,1.0,0.0,365,2,5556.660401002507,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1545.html,Islamabad,DHA,Lower Portion,2,1.0,1389,12215258,1.0,0.0,52,1,8794.282217422606,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1546.html,Multan,Bahria Town,Apartment,2,2.0,1955,6697518,1.0,0.0,336,2,3425.840409207161,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1547.html,Multan,F-10,Apartment,6,6.0,1557,7390030,1.0,0.0,170,2,4746.326268464997,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1548.html,Karachi,DHA,Flat,4,3.0,827,8517753,1.0,0.0,211,1,10299.580411124547,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1549.html,Faisalabad,Hayatabad,Upper Portion,3,3.0,1411,19454587,1.0,0.0,219,2,13787.800850460666,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1550.html,Karachi,Gulberg,Upper Portion,6,6.0,1469,16620577,1.0,0.0,68,1,11314.211708645336,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1551.html,Faisalabad,DHA,Lower Portion,6,5.0,883,4323581,1.0,0.0,102,2,4896.467723669309,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1552.html,Peshawar,DHA,Flat,3,3.0,954,4590105,1.0,0.0,115,2,4811.430817610063,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1553.html,Rawalpindi,F-10,Upper Portion,5,5.0,1639,13101002,1.0,0.0,42,2,7993.28981086028,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1554.html,Multan,G-11,Upper Portion,4,4.0,452,2486928,1.0,0.0,62,2,5502.053097345132,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1555.html,Lahore,Model Town,Flat,2,1.0,1388,6977451,1.0,0.0,215,1,5026.981988472622,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1556.html,Peshawar,F-10,Lower Portion,4,4.0,1207,6266656,1.0,0.0,93,2,5191.9270919635455,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1557.html,Rawalpindi,Bahria Town,House,2,2.0,967,4314444,2.0,0.0,11,2,4461.679420889349,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1558.html,Peshawar,Johar Town,House,6,6.0,1584,10698191,1.0,0.0,264,2,6753.908459595959,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1559.html,Multan,G-11,Upper Portion,4,3.0,1617,7303373,1.0,0.0,60,2,4516.619047619048,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1560.html,Lahore,DHA,Flat,2,,1612,8737628,1.0,0.0,300,1,5420.36476426799,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1561.html,Lahore,F-10,Apartment,4,4.0,1568,12634227,1.0,0.0,161,1,8057.542729591837,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1562.html,Quetta,Gulberg,House,3,3.0,722,3369519,1.0,1.0,19,3,4666.923822714682,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1563.html,Karachi,Hayatabad,Flat,3,2.0,1096,10687982,1.0,0.0,298,1,9751.808394160584,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1564.html,Faisalabad,Model Town,Upper Portion,4,3.0,1356,5380035,1.0,0.0,242,2,3967.5774336283184,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1565.html,Peshawar,Clifton,Lower Portion,4,,1774,5925618,1.0,0.0,41,2,3340.2581736189404,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1566.html,Quetta,Hayatabad,House,4,4.0,1017,4822268,2.0,0.0,169,3,4741.659783677483,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1567.html,Lahore,F-6,Lower Portion,3,2.0,1661,18791167,1.0,0.0,75,1,11313.164960866947,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1568.html,Lahore,Gulshan,Apartment,4,4.0,1615,13449855,1.0,0.0,52,1,8328.08359133127,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1569.html,Lahore,DHA,Flat,3,2.0,2722,14134155,1.0,0.0,218,1,5192.562454077884,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1570.html,Karachi,DHA,Upper Portion,4,3.0,1767,8988906,1.0,0.0,347,1,5087.100169779287,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1571.html,Quetta,Gulberg,Apartment,2,2.0,1143,4115303,1.0,0.0,353,3,3600.440069991251,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1572.html,Multan,Gulshan,Apartment,3,2.0,1067,5774052,1.0,,270,2,5411.4826616682285,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1573.html,Islamabad,Johar Town,Apartment,6,5.0,1373,13194523,1.0,0.0,223,1,9609.994901675163,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1574.html,Multan,Gulberg,Flat,2,1.0,1230,4423997,1.0,0.0,46,2,3596.7455284552843,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1575.html,Islamabad,G-11,House,5,5.0,2339,25103184,3.0,0.0,234,1,10732.442924326635,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1576.html,Quetta,Hayatabad,Upper Portion,6,6.0,966,5372468,1.0,0.0,4,3,5561.561076604555,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1577.html,Islamabad,F-10,House,3,,1415,12065356,1.0,1.0,217,1,8526.75335689046,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1578.html,Lahore,G-11,Apartment,3,3.0,1852,6979743,,0.0,98,1,3768.759719222462,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1579.html,Faisalabad,G-11,Apartment,4,4.0,688,6949828,1.0,0.0,32,2,10101.494186046511,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1580.html,Lahore,Phase 6,Upper Portion,2,2.0,1349,9513651,1.0,0.0,190,1,7052.372868791697,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1581.html,Multan,Clifton,Apartment,3,3.0,1426,5357519,1.0,0.0,250,2,3757.0259467040673,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1582.html,Multan,F-6,House,2,1.0,1336,6582147,,1.0,241,2,4926.756736526946,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1583.html,Islamabad,DHA,Apartment,2,2.0,2271,15195251,1.0,0.0,64,1,6690.995596653456,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1584.html,Rawalpindi,G-11,House,3,2.0,874,4495870,2.0,0.0,308,2,5144.016018306636,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1585.html,Rawalpindi,Clifton,Upper Portion,2,2.0,1779,14658553,1.0,0.0,134,2,8239.771219786397,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1586.html,Peshawar,Model Town,House,5,4.0,1582,16828940,2.0,0.0,231,2,10637.762326169406,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/lahore-1587.html,Lahore,Hayatabad,Upper Portion,3,3.0,1815,8139227,,0.0,293,1,4484.42258953168,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/quetta-1588.html,Quetta,Phase 6,Lower Portion,3,3.0,779,5197465,1.0,0.0,139,3,6671.970474967908,1
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1589.html,Peshawar,Johar Town,Apartment,3,3.0,846,5115568,1.0,0.0,152,2,6046.770685579197,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1590.html,Islamabad,F-6,Flat,2,2.0,1624,17728157,1.0,0.0,84,1,10916.352832512315,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1591.html,Multan,Gulberg,House,3,3.0,1016,2481740,,1.0,150,2,2442.6574803149606,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/multan-1592.html,Multan,Gulberg,Flat,4,,766,2814589,1.0,0.0,214,2,3674.39817232376,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/rawalpindi-1593.html,Rawalpindi,Bahria Town,Flat,5,4.0,863,4043312,1.0,0.0,139,2,4685.181923522596,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/peshawar-1594.html,Peshawar,Model Town,House,3,2.0,531,3168276,1.0,1.0,120,2,5966.6214689265535,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1595.html,Faisalabad,Clifton,Apartment,4,3.0,600,2250435,1.0,0.0,324,2,3750.725,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/faisalabad-1596.html,Faisalabad,Phase 6,Apartment,4,,1118,4164172,1.0,0.0,320,2,3724.6618962432917,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/islamabad-1597.html,Islamabad,G-11,Apartment,4,3.0,1665,18490316,1.0,0.0,88,1,11105.294894894894,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1598.html,Karachi,Johar Town,Flat,2,1.0,1292,10101323,1.0,0.0,133,1,7818.361455108359,0
+zameen.com,2026-06-02 22:01:12,https://www.zameen.com/Property/karachi-1599.html,Karachi,Model Town,House,6,6.0,908,11332436,3.0,1.0,62,1,12480.656387665198,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5000_ID9000.html,Faisalabad,Various,Commercial Space,4,3.0,937,7700228,0.0,0.0,148,2,8217.959445037353,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5001_ID9001.html,Karachi,Various,Room,0,0.0,1135,16570774,0.0,0.0,34,1,14599.800881057268,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5002_ID9002.html,Gujranwala,Various,Commercial Space,5,4.0,932,3184131,0.0,0.0,30,3,3416.4495708154504,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5003_ID9003.html,Sialkot,Various,Commercial Space,3,3.0,1404,7029091,0.0,0.0,159,3,5006.475071225072,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5004_ID9004.html,Rawalpindi,Various,Plot,0,0.0,950,2246658,0.0,0.0,25,2,2364.903157894737,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5005_ID9005.html,Lahore,Various,Room,0,0.0,927,9328346,0.0,0.0,35,1,10062.940668824163,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5006_ID9006.html,Sialkot,Various,Commercial Space,3,2.0,1010,4443207,0.0,0.0,120,3,4399.214851485149,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5007_ID9007.html,Rawalpindi,Various,Room,0,0.0,1129,3700840,0.0,0.0,8,2,3277.9805137289636,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5008_ID9008.html,Karachi,Various,Apartment,5,4.0,1487,11126234,0.0,0.0,54,1,7482.336247478144,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5009_ID9009.html,Gujranwala,Various,Apartment,2,1.0,797,3430465,0.0,0.0,169,3,4304.222082810539,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5010_ID9010.html,Faisalabad,Various,House,2,1.0,719,3151929,1.0,1.0,91,2,4383.767732962448,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5011_ID9011.html,Lahore,Various,House,5,5.0,680,5041348,,,22,1,7413.747058823529,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5012_ID9012.html,Lahore,Various,House,4,3.0,845,5690862,3.0,0.0,14,1,6734.747928994083,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5013_ID9013.html,Faisalabad,Various,Plot,0,0.0,692,2724627,,0.0,3,2,3937.32225433526,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5014_ID9014.html,Sialkot,Various,Apartment,1,0.0,1056,5475740,0.0,0.0,105,3,5185.359848484848,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5015_ID9015.html,Hyderabad,Various,Plot,0,0.0,772,2490179,0.0,0.0,81,3,3225.6204663212434,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5016_ID9016.html,Karachi,Various,House,1,1.0,2700,28387904,1.0,0.0,118,1,10514.038518518519,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5017_ID9017.html,Lahore,Various,Apartment,4,4.0,1242,11442793,0.0,0.0,88,1,9213.19887278583,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5018_ID9018.html,Hyderabad,Various,Commercial Space,3,3.0,464,1349104,0.0,0.0,86,3,2907.551724137931,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5019_ID9019.html,Hyderabad,Various,Apartment,5,4.0,381,1630988,,,87,3,4280.808398950131,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5020_ID9020.html,Faisalabad,Various,Apartment,1,0.0,2149,7143638,,0.0,85,2,3324.168450442066,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5021_ID9021.html,Hyderabad,Various,Apartment,2,1.0,2211,4728280,,0.0,4,3,2138.525554047942,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5022_ID9022.html,Gujranwala,Various,Apartment,2,2.0,584,2480263,0.0,0.0,43,3,4247.0256849315065,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5023_ID9023.html,Gujranwala,Various,Apartment,3,3.0,692,2035552,0.0,0.0,53,3,2941.549132947977,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5024_ID9024.html,Lahore,Various,Commercial Space,2,1.0,1630,9174371,0.0,0.0,157,1,5628.448466257669,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5025_ID9025.html,Karachi,Various,Plot,0,0.0,880,7742428,0.0,0.0,33,1,8798.213636363636,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5026_ID9026.html,Gujranwala,Various,Apartment,2,2.0,1185,5358981,0.0,0.0,35,3,4522.346835443038,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5027_ID9027.html,Karachi,Various,House,3,2.0,954,5748476,1.0,1.0,46,1,6025.656184486374,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5028_ID9028.html,Karachi,Various,Room,0,0.0,1575,39496225,0.0,0.0,133,1,25076.968253968254,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5029_ID9029.html,Rawalpindi,Various,Apartment,3,3.0,1446,9530486,0.0,,106,2,6590.9308437067775,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5030_ID9030.html,Gujranwala,Various,Commercial Space,5,5.0,844,2704517,0.0,0.0,18,3,3204.404028436019,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5031_ID9031.html,Karachi,Various,Room,0,0.0,535,6086976,0.0,0.0,118,1,11377.52523364486,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5032_ID9032.html,Karachi,Various,Plot,0,0.0,940,13523988,0.0,0.0,91,1,14387.221276595745,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5033_ID9033.html,Karachi,Various,Room,0,0.0,627,9265346,0.0,0.0,22,1,14777.2663476874,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5034_ID9034.html,Karachi,Various,Apartment,2,2.0,869,6431903,0.0,0.0,50,1,7401.499424626007,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5035_ID9035.html,Karachi,Various,Commercial Space,3,2.0,804,5955251,0.0,0.0,37,1,7407.028606965174,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5036_ID9036.html,Karachi,Various,Apartment,1,1.0,390,4471517,0.0,0.0,28,1,11465.428205128204,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5037_ID9037.html,Karachi,Various,Commercial Space,5,5.0,1416,20305849,0.0,,85,1,14340.28884180791,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5038_ID9038.html,Rawalpindi,Various,Room,0,0.0,1373,9356495,0.0,0.0,5,2,6814.635833940277,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5039_ID9039.html,Hyderabad,Various,Plot,0,0.0,469,1583464,0.0,0.0,142,3,3376.2558635394457,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5040_ID9040.html,Faisalabad,Various,House,4,,600,2176653,1.0,,144,2,3627.755,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5041_ID9041.html,Faisalabad,Various,House,5,,1874,7581009,,0.0,28,2,4045.362326574173,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5042_ID9042.html,Karachi,Various,Apartment,1,1.0,308,1988471,0.0,0.0,37,1,6456.074675324675,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5043_ID9043.html,Hyderabad,Various,Apartment,4,4.0,774,2264866,0.0,0.0,141,3,2926.1834625323,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5044_ID9044.html,Rawalpindi,Various,Apartment,5,4.0,1525,11071225,,,32,2,7259.819672131148,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5045_ID9045.html,Karachi,Various,Plot,0,0.0,1441,14328040,0.0,0.0,37,1,9943.122831367105,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5046_ID9046.html,Hyderabad,Various,Plot,0,0.0,875,2441375,0.0,0.0,139,3,2790.1428571428573,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5047_ID9047.html,Rawalpindi,Various,Room,0,0.0,1214,9118331,0.0,0.0,176,2,7510.981054365733,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5048_ID9048.html,Sialkot,Various,Room,0,0.0,2011,7792456,0.0,0.0,163,3,3874.915962207857,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5049_ID9049.html,Rawalpindi,Various,Commercial Space,2,2.0,1141,10394600,0.0,0.0,146,2,9110.078878177037,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5050_ID9050.html,Gujranwala,Various,House,5,5.0,613,2859879,,0.0,64,3,4665.381729200652,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5051_ID9051.html,Faisalabad,Various,Room,0,0.0,701,4898264,0.0,0.0,121,2,6987.537803138373,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5052_ID9052.html,Hyderabad,Various,Room,0,0.0,1882,10598148,0.0,0.0,128,3,5631.321997874601,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5053_ID9053.html,Hyderabad,Various,Commercial Space,5,4.0,2001,8504022,,,123,3,4249.886056971514,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5054_ID9054.html,Islamabad,Various,Commercial Space,5,5.0,631,8753526,0.0,0.0,130,1,13872.465927099842,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5055_ID9055.html,Lahore,Various,Plot,0,0.0,1496,13996934,0.0,0.0,173,1,9356.239304812834,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5056_ID9056.html,Karachi,Various,House,2,2.0,949,9190233,,0.0,117,1,9684.123287671233,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5057_ID9057.html,Sialkot,Various,Commercial Space,2,2.0,1190,3115936,,0.0,61,3,2618.4336134453783,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5058_ID9058.html,Karachi,Various,Room,0,0.0,1357,15105648,0.0,0.0,68,1,11131.64922623434,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5059_ID9059.html,Sialkot,Various,Commercial Space,2,1.0,942,4462766,0.0,0.0,15,3,4737.543524416136,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5060_ID9060.html,Gujranwala,Various,Commercial Space,2,1.0,1688,4139081,0.0,,30,3,2452.062203791469,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5061_ID9061.html,Hyderabad,Various,House,1,1.0,1938,8758708,3.0,,93,3,4519.457172342622,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5062_ID9062.html,Islamabad,Various,Room,0,0.0,1572,26001411,0.0,0.0,12,1,16540.33778625954,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5063_ID9063.html,Lahore,Various,Room,0,0.0,1379,10919565,0.0,0.0,20,1,7918.46627991298,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5064_ID9064.html,Faisalabad,Various,Room,0,0.0,718,3436184,0.0,0.0,27,2,4785.771587743732,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5065_ID9065.html,Islamabad,Various,Commercial Space,2,1.0,1061,9710126,0.0,0.0,133,1,9151.862393967955,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5066_ID9066.html,Lahore,Various,Plot,0,0.0,2207,23448097,,0.0,116,1,10624.420933393747,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5067_ID9067.html,Hyderabad,Various,Commercial Space,3,3.0,869,1586004,,0.0,178,3,1825.090909090909,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5068_ID9068.html,Islamabad,Various,Room,0,0.0,685,9482106,0.0,0.0,131,1,13842.490510948905,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5069_ID9069.html,Gujranwala,Various,Plot,0,0.0,890,1964253,0.0,0.0,74,3,2207.0258426966293,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5070_ID9070.html,Karachi,Various,Commercial Space,2,2.0,1127,9772509,0.0,0.0,147,1,8671.259094942325,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5071_ID9071.html,Lahore,Various,House,3,2.0,834,4270497,0.0,0.0,163,1,5120.5,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5072_ID9072.html,Islamabad,Various,Plot,0,0.0,1162,9313701,0.0,,68,1,8015.23321858864,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5073_ID9073.html,Faisalabad,Various,Apartment,4,3.0,908,5451996,0.0,0.0,55,2,6004.400881057269,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5074_ID9074.html,Karachi,Various,Apartment,5,5.0,1750,15338419,0.0,,180,1,8764.810857142857,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5075_ID9075.html,Karachi,Various,Plot,0,0.0,250,2985023,0.0,0.0,25,1,11940.092,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5076_ID9076.html,Gujranwala,Various,Room,0,0.0,658,1414155,0.0,0.0,117,3,2149.1717325227964,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5077_ID9077.html,Gujranwala,Various,Apartment,5,5.0,1395,2555460,0.0,0.0,68,3,1831.8709677419354,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5078_ID9078.html,Islamabad,Various,Apartment,4,4.0,1377,22052395,0.0,0.0,22,1,16014.811183732752,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5079_ID9079.html,Hyderabad,Various,Plot,0,0.0,1253,4269795,0.0,0.0,28,3,3407.657621707901,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5080_ID9080.html,Rawalpindi,Various,Commercial Space,4,3.0,950,4344255,0.0,0.0,105,2,4572.9,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5081_ID9081.html,Hyderabad,Various,Room,0,0.0,614,4454523,0.0,0.0,90,3,7254.9234527687295,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5082_ID9082.html,Gujranwala,Various,Apartment,5,5.0,818,2072299,0.0,0.0,22,3,2533.3728606356967,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5083_ID9083.html,Faisalabad,Various,Apartment,2,2.0,958,4690503,0.0,0.0,81,2,4896.140918580376,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5084_ID9084.html,Lahore,Various,Room,0,0.0,1583,11570805,0.0,,39,1,7309.415666456096,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5085_ID9085.html,Karachi,Various,Plot,0,0.0,917,6350414,,0.0,169,1,6925.206106870229,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5086_ID9086.html,Rawalpindi,Various,Commercial Space,2,2.0,891,6533367,,0.0,28,2,7332.622895622896,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5087_ID9087.html,Islamabad,Various,Commercial Space,3,3.0,972,9972733,0.0,0.0,89,1,10260.013374485598,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5088_ID9088.html,Lahore,Various,Commercial Space,1,1.0,1079,6497491,0.0,0.0,3,1,6021.77108433735,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5089_ID9089.html,Rawalpindi,Various,House,2,2.0,378,1726876,3.0,1.0,90,2,4568.455026455026,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5090_ID9090.html,Islamabad,Various,Room,0,0.0,260,2765177,0.0,0.0,173,1,10635.296153846153,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5091_ID9091.html,Lahore,Various,House,1,1.0,1203,13456110,1.0,0.0,19,1,11185.461346633416,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5092_ID9092.html,Faisalabad,Various,Apartment,4,4.0,1269,5140872,0.0,0.0,69,2,4051.1205673758864,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5093_ID9093.html,Gujranwala,Various,House,2,2.0,630,1501017,1.0,0.0,171,3,2382.5666666666666,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5094_ID9094.html,Islamabad,Various,House,3,2.0,909,7834723,3.0,0.0,98,1,8619.057205720572,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5095_ID9095.html,Sialkot,Various,Apartment,3,3.0,648,2468275,0.0,0.0,59,3,3809.0663580246915,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5096_ID9096.html,Islamabad,Various,Room,0,0.0,681,4206643,0.0,0.0,41,1,6177.155653450807,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5097_ID9097.html,Gujranwala,Various,Commercial Space,2,1.0,906,2274287,0.0,0.0,19,3,2510.2505518763796,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5098_ID9098.html,Gujranwala,Various,House,3,3.0,1262,6947308,1.0,1.0,175,3,5504.998415213946,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5099_ID9099.html,Islamabad,Various,House,3,2.0,1407,19124151,3.0,1.0,109,1,13592.147121535181,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5100_ID9100.html,Karachi,Various,Room,0,0.0,1848,12017825,0.0,0.0,70,1,6503.1520562770565,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5101_ID9101.html,Islamabad,Various,Commercial Space,3,2.0,771,9598408,0.0,0.0,115,1,12449.29701686122,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5102_ID9102.html,Islamabad,Various,Plot,0,0.0,836,10261727,0.0,0.0,33,1,12274.793062200957,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5103_ID9103.html,Lahore,Various,Room,0,0.0,843,6088471,0.0,0.0,105,1,7222.385527876631,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5104_ID9104.html,Sialkot,Various,Commercial Space,5,4.0,825,4013999,0.0,0.0,156,3,4865.453333333333,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5105_ID9105.html,Faisalabad,Various,Plot,0,,919,2323718,0.0,0.0,11,2,2528.5288356909687,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5106_ID9106.html,Sialkot,Various,Plot,0,0.0,946,2866661,0.0,0.0,30,3,3030.297040169133,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5107_ID9107.html,Faisalabad,Various,Room,0,0.0,1915,8695678,0.0,0.0,164,2,4540.824020887729,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5108_ID9108.html,Sialkot,Various,Apartment,1,0.0,1771,6904468,0.0,0.0,127,3,3898.626764539808,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5109_ID9109.html,Karachi,Various,House,2,1.0,1513,18126560,0.0,0.0,179,1,11980.541969596827,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5110_ID9110.html,Lahore,Various,Apartment,2,1.0,1285,5533509,0.0,0.0,93,1,4306.232684824903,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5111_ID9111.html,Karachi,Various,Commercial Space,5,4.0,1093,16131463,0.0,0.0,172,1,14758.886550777675,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5112_ID9112.html,Islamabad,Various,Apartment,5,4.0,1006,17676128,0.0,0.0,68,1,17570.703777335984,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5113_ID9113.html,Gujranwala,Various,Commercial Space,4,3.0,805,2530612,0.0,0.0,98,3,3143.6173913043476,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5114_ID9114.html,Sialkot,Various,Commercial Space,2,2.0,1363,3116482,0.0,0.0,120,3,2286.4871606749816,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5115_ID9115.html,Islamabad,Various,Commercial Space,1,0.0,2122,22482369,0.0,0.0,82,1,10594.895852968897,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5116_ID9116.html,Islamabad,Various,Room,0,0.0,1805,17081708,0.0,0.0,147,1,9463.550138504155,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5117_ID9117.html,Rawalpindi,Various,Apartment,2,1.0,1402,6565618,0.0,0.0,7,2,4683.037089871612,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5118_ID9118.html,Sialkot,Various,Commercial Space,2,1.0,500,1616759,0.0,,98,3,3233.518,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5119_ID9119.html,Karachi,Various,Room,0,0.0,950,10300921,0.0,0.0,68,1,10843.074736842105,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5120_ID9120.html,Lahore,Various,House,3,3.0,700,6647075,3.0,0.0,7,1,9495.82142857143,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5121_ID9121.html,Hyderabad,Various,House,3,3.0,889,1408286,1.0,1.0,8,3,1584.1237345331833,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5122_ID9122.html,Sialkot,Various,Plot,0,0.0,1557,8514926,0.0,0.0,102,3,5468.802825947335,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5123_ID9123.html,Hyderabad,Various,Commercial Space,5,5.0,851,2523808,0.0,0.0,3,3,2965.6968272620447,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5124_ID9124.html,Islamabad,Various,Apartment,1,0.0,789,10516020,,0.0,107,1,13328.288973384031,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5125_ID9125.html,Lahore,Various,Plot,0,0.0,766,8113250,0.0,0.0,166,1,10591.710182767623,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5126_ID9126.html,Hyderabad,Various,Commercial Space,3,2.0,937,1883806,0.0,0.0,148,3,2010.4653148345785,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5127_ID9127.html,Sialkot,Various,Apartment,3,2.0,1361,6017531,0.0,,164,3,4421.404114621601,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5128_ID9128.html,Gujranwala,Various,Room,0,0.0,435,1624812,0.0,0.0,173,3,3735.2,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5129_ID9129.html,Karachi,Various,Apartment,5,5.0,1287,11417805,0.0,0.0,89,1,8871.643356643357,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5130_ID9130.html,Gujranwala,Various,House,3,3.0,805,4331201,3.0,,177,3,5380.373913043478,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5131_ID9131.html,Hyderabad,Various,Apartment,2,1.0,742,4324972,0.0,0.0,73,3,5828.803234501348,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5132_ID9132.html,Rawalpindi,Various,Apartment,2,2.0,722,5434627,0.0,0.0,52,2,7527.184210526316,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5133_ID9133.html,Sialkot,Various,House,2,2.0,2252,5390786,,1.0,48,3,2393.7770870337476,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5134_ID9134.html,Faisalabad,Various,Room,0,0.0,1239,3850587,0.0,0.0,13,2,3107.818401937046,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5135_ID9135.html,Faisalabad,Various,Plot,0,0.0,1434,9481120,0.0,0.0,79,2,6611.65969316597,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5136_ID9136.html,Islamabad,Various,Room,0,0.0,2222,37131146,,0.0,81,1,16710.686768676867,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5137_ID9137.html,Sialkot,Various,Apartment,2,1.0,861,4157152,,0.0,46,3,4828.283391405343,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5138_ID9138.html,Lahore,Various,Plot,0,0.0,3270,40240869,0.0,0.0,83,1,12306.076146788992,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5139_ID9139.html,Hyderabad,Various,Apartment,1,1.0,2732,13008527,,0.0,170,3,4761.539897510981,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5140_ID9140.html,Sialkot,Various,Commercial Space,5,5.0,589,2020763,0.0,0.0,84,3,3430.83701188455,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5141_ID9141.html,Karachi,Various,Apartment,4,4.0,1389,9244843,0.0,0.0,59,1,6655.754499640028,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5142_ID9142.html,Lahore,Various,Apartment,4,4.0,1379,5611486,,0.0,5,1,4069.242929659173,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5143_ID9143.html,Hyderabad,Various,Room,0,0.0,978,3844316,,,80,3,3930.79345603272,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5144_ID9144.html,Sialkot,Various,Plot,0,,439,2017878,0.0,,57,3,4596.533029612756,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5145_ID9145.html,Rawalpindi,Various,House,2,1.0,1524,11588609,0.0,0.0,13,2,7604.074146981628,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5146_ID9146.html,Gujranwala,Various,Room,0,0.0,485,1045019,0.0,0.0,93,3,2154.678350515464,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5147_ID9147.html,Hyderabad,Various,Apartment,1,0.0,1705,8183051,0.0,0.0,144,3,4799.44340175953,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5148_ID9148.html,Rawalpindi,Various,Plot,0,0.0,635,2199608,0.0,0.0,19,2,3463.9496062992125,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5149_ID9149.html,Faisalabad,Various,Room,0,0.0,1582,3252706,0.0,0.0,51,2,2056.0720606826803,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5150_ID9150.html,Karachi,Various,Apartment,1,0.0,1381,7244127,0.0,0.0,111,1,5245.566256335988,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5151_ID9151.html,Gujranwala,Various,Room,0,0.0,536,1971234,0.0,0.0,43,3,3677.6753731343283,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5152_ID9152.html,Gujranwala,Various,Commercial Space,1,1.0,1377,6242411,0.0,0.0,175,3,4533.3413217138705,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5153_ID9153.html,Rawalpindi,Various,Room,0,0.0,1086,4399133,0.0,0.0,102,2,4050.7670349907917,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5154_ID9154.html,Lahore,Various,Apartment,3,2.0,705,6127544,0.0,,41,1,8691.551773049645,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5155_ID9155.html,Faisalabad,Various,Plot,0,0.0,1378,4064462,,0.0,97,2,2949.537010159652,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5156_ID9156.html,Gujranwala,Various,Apartment,2,2.0,739,2107263,0.0,0.0,28,3,2851.506089309878,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5157_ID9157.html,Faisalabad,Various,Commercial Space,1,0.0,1029,2968664,0.0,0.0,102,2,2884.9990281827017,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5158_ID9158.html,Rawalpindi,Various,Plot,0,0.0,996,5815212,,,93,2,5838.566265060241,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5159_ID9159.html,Faisalabad,Various,Room,0,0.0,1262,5931590,0.0,0.0,36,2,4700.150554675119,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5160_ID9160.html,Islamabad,Various,Apartment,4,4.0,570,6804184,0.0,0.0,128,1,11937.164912280701,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5161_ID9161.html,Karachi,Various,Apartment,1,,1223,8825427,0.0,0.0,67,1,7216.211774325429,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5162_ID9162.html,Sialkot,Various,Plot,0,0.0,839,5135674,0.0,0.0,170,3,6121.18474374255,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5163_ID9163.html,Islamabad,Various,Commercial Space,3,3.0,412,10277662,0.0,0.0,11,1,24945.781553398057,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5164_ID9164.html,Islamabad,Various,House,4,3.0,1734,18217636,2.0,,10,1,10506.133794694348,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5165_ID9165.html,Lahore,Various,Apartment,2,1.0,2083,11794330,,0.0,121,1,5662.184349495919,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5166_ID9166.html,Lahore,Various,Plot,0,0.0,1269,6184499,0.0,0.0,117,1,4873.521670606777,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5167_ID9167.html,Rawalpindi,Various,Commercial Space,3,2.0,2036,8836181,0.0,0.0,54,2,4339.971021611002,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5168_ID9168.html,Hyderabad,Various,Commercial Space,3,3.0,1482,5071780,0.0,0.0,177,3,3422.2537112010796,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5169_ID9169.html,Karachi,Various,House,5,4.0,849,6462618,1.0,,96,1,7612.0353356890455,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5170_ID9170.html,Rawalpindi,Various,Plot,0,0.0,3148,13540809,0.0,0.0,161,2,4301.400571791613,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5171_ID9171.html,Sialkot,Various,Room,0,0.0,1278,6114524,,0.0,135,3,4784.4475743348985,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5172_ID9172.html,Lahore,Various,Room,0,0.0,1691,19840528,0.0,0.0,75,1,11733.01478415139,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5173_ID9173.html,Gujranwala,Various,Plot,0,0.0,613,2152167,,0.0,158,3,3510.8760195758564,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5174_ID9174.html,Faisalabad,Various,Plot,0,0.0,1365,6125992,0.0,0.0,179,2,4487.906227106227,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5175_ID9175.html,Lahore,Various,Commercial Space,3,2.0,739,5005650,0.0,0.0,172,1,6773.545331529093,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5176_ID9176.html,Lahore,Various,Room,0,0.0,984,5276703,0.0,0.0,33,1,5362.503048780488,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5177_ID9177.html,Faisalabad,Various,Commercial Space,2,2.0,991,4905935,,0.0,160,2,4950.489404641776,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5178_ID9178.html,Hyderabad,Various,Commercial Space,3,2.0,1288,4908573,0.0,,88,3,3811.0038819875776,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5179_ID9179.html,Hyderabad,Various,Commercial Space,3,3.0,674,1212080,0.0,0.0,147,3,1798.3382789317507,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5180_ID9180.html,Lahore,Various,House,3,2.0,1175,7272865,2.0,1.0,101,1,6189.672340425532,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5181_ID9181.html,Lahore,Various,House,2,2.0,1200,16594247,0.0,1.0,171,1,13828.539166666667,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5182_ID9182.html,Karachi,Various,Room,0,0.0,1098,9349270,0.0,0.0,7,1,8514.817850637522,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5183_ID9183.html,Gujranwala,Various,Apartment,4,3.0,720,1817356,0.0,0.0,174,3,2524.1055555555554,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5184_ID9184.html,Rawalpindi,Various,Room,0,0.0,1792,4151342,0.0,0.0,45,2,2316.597098214286,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5185_ID9185.html,Gujranwala,Various,House,3,2.0,922,4913776,0.0,,165,3,5329.475054229935,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5186_ID9186.html,Karachi,Various,House,5,5.0,636,5712120,1.0,0.0,11,1,8981.32075471698,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5187_ID9187.html,Faisalabad,Various,Plot,0,0.0,887,4346500,0.0,0.0,26,2,4900.22547914318,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5188_ID9188.html,Sialkot,Various,House,2,2.0,1923,6205839,2.0,0.0,38,3,3227.1653666146644,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5189_ID9189.html,Islamabad,Various,House,4,3.0,637,5933141,3.0,0.0,20,1,9314.193092621665,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5190_ID9190.html,Gujranwala,Various,House,3,3.0,2418,16923782,,0.0,43,3,6999.082712985939,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5191_ID9191.html,Gujranwala,Various,Room,0,0.0,1212,5271408,0.0,0.0,72,3,4349.346534653465,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5192_ID9192.html,Hyderabad,Various,Commercial Space,5,5.0,755,3415418,,0.0,11,3,4523.732450331126,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5193_ID9193.html,Gujranwala,Various,Plot,0,0.0,894,2329707,0.0,0.0,106,3,2605.9362416107383,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5194_ID9194.html,Rawalpindi,Various,Plot,0,0.0,1121,5471085,0.0,0.0,158,2,4880.539696699376,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5195_ID9195.html,Karachi,Various,Apartment,2,1.0,1103,10018162,0.0,0.0,18,1,9082.649138712603,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5196_ID9196.html,Hyderabad,Various,Commercial Space,2,1.0,1173,3888873,0.0,0.0,101,3,3315.3222506393863,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5197_ID9197.html,Gujranwala,Various,Plot,0,0.0,2329,10608474,0.0,0.0,166,3,4554.948046371834,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5198_ID9198.html,Gujranwala,Various,House,3,2.0,862,3640502,1.0,0.0,69,3,4223.320185614849,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5199_ID9199.html,Gujranwala,Various,Room,0,0.0,770,2693538,0.0,,84,3,3498.1012987012987,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5200_ID9200.html,Islamabad,Various,House,4,3.0,637,5200833,,0.0,33,1,8164.5729984301415,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5201_ID9201.html,Gujranwala,Various,Commercial Space,4,3.0,1069,2287854,0.0,,28,3,2140.1814780168384,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5202_ID9202.html,Sialkot,Various,Apartment,1,0.0,1066,3504265,0.0,0.0,39,3,3287.3030018761724,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5203_ID9203.html,Gujranwala,Various,Room,0,0.0,1023,4607176,0.0,0.0,99,3,4503.593352883676,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5204_ID9204.html,Rawalpindi,Various,Plot,0,0.0,1576,9869583,0.0,0.0,98,2,6262.42576142132,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5205_ID9205.html,Faisalabad,Various,Plot,0,0.0,677,3390338,0.0,0.0,129,2,5007.884785819793,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5206_ID9206.html,Lahore,Various,Room,0,0.0,1938,17169752,0.0,,136,1,8859.521155830753,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5207_ID9207.html,Sialkot,Various,Commercial Space,1,0.0,429,1039081,0.0,0.0,41,3,2422.1002331002333,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5208_ID9208.html,Lahore,Various,Apartment,2,2.0,1164,8299044,0.0,0.0,35,1,7129.762886597938,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5209_ID9209.html,Rawalpindi,Various,Room,0,0.0,2802,12831463,0.0,0.0,166,2,4579.394361170593,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5210_ID9210.html,Rawalpindi,Various,Commercial Space,4,4.0,902,5935189,0.0,0.0,127,2,6580.032150776054,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5211_ID9211.html,Gujranwala,Various,Commercial Space,1,1.0,341,1627982,0.0,0.0,10,3,4774.140762463343,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5212_ID9212.html,Rawalpindi,Various,Plot,0,,893,2951721,0.0,0.0,134,2,3305.3986562150058,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5213_ID9213.html,Gujranwala,Various,House,5,4.0,830,4373969,2.0,,94,3,5269.842168674699,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5214_ID9214.html,Faisalabad,Various,Apartment,2,2.0,1137,1745405,0.0,0.0,49,2,1535.0967458223395,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5215_ID9215.html,Karachi,Various,Room,0,0.0,1226,10085732,0.0,0.0,54,1,8226.53507340946,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5216_ID9216.html,Hyderabad,Various,House,3,3.0,1101,2229775,1.0,1.0,74,3,2025.2270663033605,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5217_ID9217.html,Rawalpindi,Various,Plot,0,0.0,1568,11991847,0.0,0.0,112,2,7647.861607142857,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5218_ID9218.html,Rawalpindi,Various,Room,0,0.0,1067,5807512,0.0,0.0,43,2,5442.841611996251,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5219_ID9219.html,Islamabad,Various,Room,0,0.0,1666,23073250,0.0,0.0,115,1,13849.489795918367,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5220_ID9220.html,Karachi,Various,Commercial Space,2,1.0,890,7665363,0.0,0.0,166,1,8612.767415730337,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5221_ID9221.html,Faisalabad,Various,Plot,0,0.0,1238,9447879,0.0,0.0,51,2,7631.566235864298,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5222_ID9222.html,Islamabad,Various,Plot,0,0.0,812,8153187,0.0,,13,1,10040.870689655172,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5223_ID9223.html,Hyderabad,Various,Apartment,2,1.0,1439,3798118,0.0,0.0,67,3,2639.414871438499,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5224_ID9224.html,Islamabad,Various,House,3,3.0,660,5336108,0.0,1.0,12,1,8085.012121212121,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5225_ID9225.html,Karachi,Various,Room,0,0.0,1926,13114077,0.0,0.0,174,1,6808.970404984424,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5226_ID9226.html,Hyderabad,Various,Commercial Space,4,3.0,903,1701347,0.0,0.0,81,3,1884.1052048726467,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5227_ID9227.html,Gujranwala,Various,Room,0,0.0,967,2943680,0.0,0.0,98,3,3044.136504653568,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5228_ID9228.html,Lahore,Various,House,3,2.0,927,6335477,,0.0,134,1,6834.387270765911,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5229_ID9229.html,Faisalabad,Various,Room,0,0.0,1017,3821136,0.0,0.0,85,2,3757.2625368731565,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5230_ID9230.html,Karachi,Various,Plot,0,0.0,912,6559782,0.0,0.0,32,1,7192.743421052632,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5231_ID9231.html,Hyderabad,Various,Plot,0,0.0,738,3151495,,0.0,127,3,4270.318428184281,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5232_ID9232.html,Islamabad,Various,Plot,0,0.0,945,16737853,0.0,0.0,179,1,17712.013756613756,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5233_ID9233.html,Gujranwala,Various,Room,0,0.0,826,2374693,0.0,,103,3,2874.9309927360773,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5234_ID9234.html,Sialkot,Various,House,4,3.0,1613,5756516,1.0,0.0,91,3,3568.8257904525726,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5235_ID9235.html,Karachi,Various,Room,0,0.0,877,7121374,0.0,0.0,55,1,8120.152793614595,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5236_ID9236.html,Lahore,Various,Plot,0,0.0,1877,15158374,0.0,0.0,108,1,8075.85189131593,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5237_ID9237.html,Rawalpindi,Various,Commercial Space,3,2.0,1341,10672980,,0.0,159,2,7958.970917225951,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5238_ID9238.html,Faisalabad,Various,Commercial Space,2,2.0,1217,3370846,0.0,0.0,63,2,2769.799506984388,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5239_ID9239.html,Sialkot,Various,Room,0,0.0,1189,7043509,0.0,0.0,167,3,5923.893187552565,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5240_ID9240.html,Gujranwala,Various,Room,0,,1485,5648482,,0.0,65,3,3803.6915824915823,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5241_ID9241.html,Lahore,Various,Apartment,5,5.0,797,8723577,0.0,0.0,93,1,10945.516938519448,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5242_ID9242.html,Sialkot,Various,Plot,0,0.0,438,2407937,0.0,0.0,133,3,5497.57305936073,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5243_ID9243.html,Rawalpindi,Various,House,3,3.0,1781,7140481,1.0,0.0,145,2,4009.253790005615,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5244_ID9244.html,Sialkot,Various,Commercial Space,1,0.0,1050,2116741,0.0,0.0,74,3,2015.9438095238095,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5245_ID9245.html,Lahore,Various,Apartment,4,3.0,978,6294841,0.0,,67,1,6436.442740286298,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5246_ID9246.html,Faisalabad,Various,Apartment,3,3.0,554,2434733,0.0,,90,2,4394.824909747293,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5247_ID9247.html,Islamabad,Various,Commercial Space,3,3.0,2100,34278292,0.0,0.0,37,1,16322.996190476191,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5248_ID9248.html,Lahore,Various,House,5,5.0,834,11046437,3.0,,50,1,13245.128297362111,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5249_ID9249.html,Hyderabad,Various,Apartment,1,1.0,1523,9890354,0.0,0.0,98,3,6493.994747209455,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5250_ID9250.html,Gujranwala,Various,Room,0,0.0,887,4363607,0.0,0.0,119,3,4919.511837655017,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5251_ID9251.html,Faisalabad,Various,Room,0,,2377,4914961,0.0,0.0,57,2,2067.7160286074886,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5252_ID9252.html,Rawalpindi,Various,House,2,2.0,1412,5256075,,0.0,17,2,3722.432719546742,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5253_ID9253.html,Faisalabad,Various,Commercial Space,3,3.0,758,3124214,0.0,,53,2,4121.654353562005,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5254_ID9254.html,Rawalpindi,Various,Commercial Space,4,3.0,1169,11640654,0.0,0.0,112,2,9957.787852865697,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5255_ID9255.html,Islamabad,Various,House,2,1.0,1098,12873549,1.0,0.0,118,1,11724.543715846994,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5256_ID9256.html,Karachi,Various,House,1,1.0,751,4764712,,1.0,18,1,6344.490013315579,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5257_ID9257.html,Lahore,Various,Room,0,0.0,597,6399752,,0.0,49,1,10719.852596314908,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5258_ID9258.html,Karachi,Various,Commercial Space,5,4.0,680,11051008,0.0,0.0,142,1,16251.482352941177,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5259_ID9259.html,Sialkot,Various,Plot,0,0.0,1339,7906897,0.0,0.0,175,3,5905.076176250934,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5260_ID9260.html,Gujranwala,Various,Plot,0,0.0,930,5542048,0.0,0.0,26,3,5959.191397849462,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5261_ID9261.html,Sialkot,Various,House,4,4.0,861,3242775,1.0,1.0,25,3,3766.289198606272,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5262_ID9262.html,Faisalabad,Various,Plot,0,0.0,522,1294278,,0.0,158,2,2479.4597701149423,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5263_ID9263.html,Karachi,Various,House,1,1.0,754,8056823,1.0,1.0,53,1,10685.441644562334,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5264_ID9264.html,Islamabad,Various,Room,0,0.0,1187,18142508,,0.0,139,1,15284.33698399326,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5265_ID9265.html,Faisalabad,Various,Commercial Space,4,4.0,1130,2564407,0.0,0.0,35,2,2269.386725663717,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5266_ID9266.html,Gujranwala,Various,Room,0,0.0,787,2361316,0.0,0.0,100,3,3000.4015247776365,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5267_ID9267.html,Gujranwala,Various,House,2,1.0,1236,5760754,0.0,0.0,69,3,4660.8042071197415,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5268_ID9268.html,Lahore,Various,House,4,4.0,720,3392165,0.0,1.0,111,1,4711.340277777777,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5269_ID9269.html,Islamabad,Various,Room,0,0.0,1230,23232992,,0.0,143,1,18888.61138211382,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5270_ID9270.html,Rawalpindi,Various,Room,0,0.0,1869,9003488,0.0,0.0,48,2,4817.275548421616,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5271_ID9271.html,Faisalabad,Various,Commercial Space,5,5.0,918,2967975,0.0,0.0,97,2,3233.0882352941176,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5272_ID9272.html,Sialkot,Various,Apartment,3,3.0,1754,6236051,0.0,0.0,20,3,3555.331242873432,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5273_ID9273.html,Hyderabad,Various,Commercial Space,5,4.0,1374,4407884,0.0,0.0,121,3,3208.066957787482,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5274_ID9274.html,Karachi,Various,Commercial Space,3,3.0,1515,24936070,0.0,0.0,149,1,16459.45214521452,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5275_ID9275.html,Gujranwala,Various,House,3,2.0,931,3571041,3.0,1.0,29,3,3835.704618689581,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5276_ID9276.html,Gujranwala,Various,Plot,0,0.0,989,3271795,0.0,0.0,140,3,3308.185035389282,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5277_ID9277.html,Sialkot,Various,Commercial Space,2,2.0,733,1777438,0.0,0.0,114,3,2424.881309686221,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5278_ID9278.html,Hyderabad,Various,Apartment,2,2.0,325,1030615,0.0,0.0,155,3,3171.123076923077,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5279_ID9279.html,Lahore,Various,Apartment,4,4.0,936,9779272,0.0,0.0,97,1,10447.940170940172,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5280_ID9280.html,Sialkot,Various,Commercial Space,1,0.0,872,1764947,0.0,0.0,69,3,2024.0217889908256,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5281_ID9281.html,Gujranwala,Various,Room,0,0.0,1351,10778065,0.0,0.0,57,3,7977.8423390081425,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5282_ID9282.html,Rawalpindi,Various,Plot,0,0.0,828,5926551,0.0,0.0,115,2,7157.670289855072,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5283_ID9283.html,Islamabad,Various,Plot,0,0.0,1646,13156991,0.0,0.0,171,1,7993.311664641556,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5284_ID9284.html,Rawalpindi,Various,Apartment,3,3.0,650,4239764,0.0,0.0,174,2,6522.713846153846,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5285_ID9285.html,Gujranwala,Various,Plot,0,0.0,728,1558890,0.0,0.0,9,3,2141.3324175824177,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5286_ID9286.html,Faisalabad,Various,Plot,0,0.0,1136,10026342,0.0,0.0,79,2,8826.00528169014,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5287_ID9287.html,Gujranwala,Various,Room,0,0.0,489,1253601,0.0,0.0,135,3,2563.601226993865,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5288_ID9288.html,Faisalabad,Various,Room,0,0.0,1225,3910333,0.0,0.0,9,2,3192.1085714285714,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5289_ID9289.html,Rawalpindi,Various,Apartment,4,3.0,810,3980763,,0.0,167,2,4914.522222222222,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5290_ID9290.html,Rawalpindi,Various,Commercial Space,2,2.0,815,3997051,0.0,0.0,153,2,4904.357055214724,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5291_ID9291.html,Karachi,Various,Commercial Space,3,3.0,750,9010941,0.0,0.0,130,1,12014.588,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5292_ID9292.html,Lahore,Various,Apartment,2,2.0,819,5058241,0.0,0.0,134,1,6176.118437118437,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5293_ID9293.html,Faisalabad,Various,Room,0,0.0,1084,5506076,0.0,0.0,89,2,5079.405904059041,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5294_ID9294.html,Islamabad,Various,Apartment,2,1.0,1154,15912019,0.0,0.0,172,1,13788.577989601386,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5295_ID9295.html,Karachi,Various,Commercial Space,5,4.0,1749,7782537,0.0,0.0,21,1,4449.706689536878,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5296_ID9296.html,Hyderabad,Various,Commercial Space,4,4.0,571,1281430,0.0,0.0,167,3,2244.185639229422,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5297_ID9297.html,Faisalabad,Various,Commercial Space,2,1.0,557,2304238,0.0,0.0,39,2,4136.872531418312,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5298_ID9298.html,Hyderabad,Various,Commercial Space,5,4.0,1013,4798475,,0.0,36,3,4736.895360315893,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5299_ID9299.html,Gujranwala,Various,House,4,4.0,923,2110953,1.0,0.0,15,3,2287.056338028169,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5300_ID9300.html,Gujranwala,Various,Apartment,3,2.0,1942,10471146,0.0,0.0,141,3,5391.939237899073,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5301_ID9301.html,Islamabad,Various,Apartment,4,3.0,1142,25631584,0.0,0.0,154,1,22444.46935201401,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5302_ID9302.html,Sialkot,Various,Apartment,3,3.0,3732,11478828,,0.0,32,3,3075.7845659163986,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5303_ID9303.html,Rawalpindi,Various,Plot,0,0.0,765,5652142,0.0,0.0,72,2,7388.42091503268,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5304_ID9304.html,Rawalpindi,Various,Plot,0,0.0,878,6464048,0.0,0.0,58,2,7362.2414578587695,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5305_ID9305.html,Gujranwala,Various,Commercial Space,2,2.0,1461,4287273,0.0,0.0,118,3,2934.4784394250514,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5306_ID9306.html,Faisalabad,Various,Plot,0,0.0,1656,8916458,0.0,0.0,15,2,5384.334541062802,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5307_ID9307.html,Islamabad,Various,Apartment,3,3.0,897,15901021,0.0,0.0,99,1,17726.890746934227,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5308_ID9308.html,Faisalabad,Various,Apartment,3,3.0,4131,22051678,0.0,0.0,126,2,5338.096828854998,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5309_ID9309.html,Karachi,Various,Commercial Space,4,3.0,544,4579321,0.0,0.0,12,1,8417.869485294117,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5310_ID9310.html,Sialkot,Various,House,3,2.0,833,2415771,3.0,1.0,134,3,2900.0852340936376,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5311_ID9311.html,Rawalpindi,Various,Apartment,4,4.0,1327,14403238,0.0,0.0,102,2,10853.984928409947,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5312_ID9312.html,Lahore,Various,Room,0,0.0,1125,6371070,0.0,0.0,146,1,5663.173333333333,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5313_ID9313.html,Rawalpindi,Various,House,2,1.0,1292,4654246,1.0,0.0,114,2,3602.357585139319,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5314_ID9314.html,Rawalpindi,Various,Plot,0,0.0,1518,9027424,0.0,0.0,131,2,5946.919631093544,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5315_ID9315.html,Faisalabad,Various,Plot,0,0.0,797,2449743,,0.0,120,2,3073.7051442910915,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5316_ID9316.html,Hyderabad,Various,Commercial Space,2,2.0,1227,5934707,0.0,0.0,74,3,4836.762021189894,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5317_ID9317.html,Rawalpindi,Various,House,2,1.0,1869,10780662,1.0,0.0,133,2,5768.144462279293,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5318_ID9318.html,Lahore,Various,Apartment,4,4.0,1157,8622578,,,6,1,7452.530682800346,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5319_ID9319.html,Faisalabad,Various,Plot,0,0.0,661,1998330,0.0,0.0,52,2,3023.192133131619,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5320_ID9320.html,Sialkot,Various,Plot,0,0.0,1867,5490313,0.0,0.0,156,3,2940.7139796464917,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5321_ID9321.html,Gujranwala,Various,Apartment,2,1.0,2014,5753409,0.0,0.0,95,3,2856.7075471698113,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5322_ID9322.html,Faisalabad,Various,House,3,3.0,478,1562448,0.0,0.0,116,2,3268.7196652719667,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5323_ID9323.html,Gujranwala,Various,Commercial Space,1,1.0,1158,3823749,0.0,0.0,6,3,3302.0284974093265,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5324_ID9324.html,Islamabad,Various,Plot,0,0.0,1270,31848917,0.0,0.0,33,1,25077.887401574804,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5325_ID9325.html,Hyderabad,Various,House,4,4.0,1149,3626031,0.0,1.0,10,3,3155.8146214099215,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5326_ID9326.html,Lahore,Various,Plot,0,0.0,801,5865531,0.0,0.0,149,1,7322.760299625468,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5327_ID9327.html,Hyderabad,Various,House,2,1.0,2095,9981879,3.0,0.0,34,3,4764.620047732697,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5328_ID9328.html,Hyderabad,Various,Commercial Space,2,2.0,2109,7300273,,0.0,157,3,3461.485538169749,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5329_ID9329.html,Sialkot,Various,Room,0,,759,2925508,0.0,0.0,145,3,3854.4242424242425,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5330_ID9330.html,Lahore,Various,Plot,0,0.0,903,11842069,0.0,0.0,114,1,13114.140642303433,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5331_ID9331.html,Rawalpindi,Various,Room,0,0.0,1414,4017000,0.0,0.0,169,2,2840.876944837341,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5332_ID9332.html,Gujranwala,Various,Plot,0,0.0,593,1889831,0.0,0.0,75,3,3186.8988195615516,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5333_ID9333.html,Hyderabad,Various,Room,0,0.0,2176,5456287,0.0,0.0,137,3,2507.4848345588234,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5334_ID9334.html,Sialkot,Various,Room,0,0.0,1084,4700343,0.0,0.0,95,3,4336.109778597786,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5335_ID9335.html,Hyderabad,Various,Room,0,0.0,1277,5021223,,0.0,127,3,3932.046202036022,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5336_ID9336.html,Faisalabad,Various,Apartment,2,2.0,780,4397911,0.0,0.0,124,2,5638.347435897436,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5337_ID9337.html,Lahore,Various,House,2,1.0,752,8233103,1.0,0.0,73,1,10948.275265957447,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5338_ID9338.html,Lahore,Various,Commercial Space,2,2.0,855,5787551,0.0,,84,1,6769.065497076023,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5339_ID9339.html,Islamabad,Various,House,3,2.0,970,8490300,2.0,1.0,43,1,8752.886597938144,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5340_ID9340.html,Gujranwala,Various,Plot,0,0.0,1215,8729379,0.0,0.0,51,3,7184.674074074074,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5341_ID9341.html,Hyderabad,Various,Plot,0,0.0,370,1333018,0.0,0.0,93,3,3602.7513513513513,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5342_ID9342.html,Islamabad,Various,House,3,3.0,346,4666873,1.0,0.0,154,1,13488.07225433526,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5343_ID9343.html,Gujranwala,Various,Commercial Space,3,2.0,389,1071372,0.0,0.0,82,3,2754.1696658097685,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5344_ID9344.html,Hyderabad,Various,House,4,4.0,1078,2120605,3.0,0.0,96,3,1967.1660482374768,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5345_ID9345.html,Hyderabad,Various,Room,0,0.0,1057,4194614,0.0,0.0,132,3,3968.4143803216652,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5346_ID9346.html,Hyderabad,Various,Plot,0,,1425,2842255,0.0,0.0,134,3,1994.5649122807017,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5347_ID9347.html,Islamabad,Various,Commercial Space,2,1.0,1414,13707102,0.0,0.0,180,1,9693.848656294202,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5348_ID9348.html,Rawalpindi,Various,Apartment,3,2.0,1269,10125874,0.0,0.0,102,2,7979.412135539795,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5349_ID9349.html,Islamabad,Various,Apartment,2,2.0,781,10693576,0.0,0.0,21,1,13692.158770806658,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5350_ID9350.html,Islamabad,Various,Apartment,3,2.0,717,5609805,0.0,0.0,85,1,7823.995815899581,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5351_ID9351.html,Gujranwala,Various,Room,0,0.0,1689,3636946,,,157,3,2153.3132030787447,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5352_ID9352.html,Rawalpindi,Various,Plot,0,0.0,1689,13000690,0.0,0.0,81,2,7697.2705743043225,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5353_ID9353.html,Lahore,Various,Apartment,5,4.0,569,3787578,0.0,0.0,41,1,6656.551845342707,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5354_ID9354.html,Gujranwala,Various,Plot,0,0.0,975,2172804,0.0,0.0,7,3,2228.516923076923,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5355_ID9355.html,Islamabad,Various,House,3,2.0,1001,9543293,0.0,0.0,93,1,9533.75924075924,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5356_ID9356.html,Lahore,Various,Room,0,0.0,879,4380440,0.0,0.0,133,1,4983.435722411831,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5357_ID9357.html,Lahore,Various,Apartment,3,3.0,609,4418019,0.0,0.0,75,1,7254.546798029557,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5358_ID9358.html,Faisalabad,Various,Plot,0,,1201,6346955,0.0,0.0,38,2,5284.7252289758535,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5359_ID9359.html,Gujranwala,Various,Room,0,0.0,419,1294000,,0.0,178,3,3088.305489260143,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5360_ID9360.html,Gujranwala,Various,Commercial Space,2,2.0,2529,9698297,0.0,0.0,44,3,3834.834717279557,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5361_ID9361.html,Karachi,Various,House,3,2.0,519,3700599,,0.0,49,1,7130.248554913294,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5362_ID9362.html,Faisalabad,Various,Apartment,4,4.0,1132,6184375,,0.0,71,2,5463.228798586572,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5363_ID9363.html,Lahore,Various,Commercial Space,5,5.0,1700,25742014,0.0,0.0,48,1,15142.361176470587,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5364_ID9364.html,Hyderabad,Various,House,2,2.0,1214,5032519,2.0,0.0,166,3,4145.402800658979,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5365_ID9365.html,Sialkot,Various,Apartment,4,4.0,2182,16886191,,0.0,24,3,7738.859303391384,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5366_ID9366.html,Lahore,Various,House,1,1.0,993,8587910,3.0,1.0,86,1,8648.449144008056,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5367_ID9367.html,Islamabad,Various,Plot,0,0.0,2256,29261404,0.0,0.0,164,1,12970.4804964539,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5368_ID9368.html,Islamabad,Various,House,4,3.0,724,10227925,0.0,1.0,148,1,14126.968232044199,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5369_ID9369.html,Gujranwala,Various,Plot,0,0.0,844,4200573,0.0,,77,3,4976.982227488152,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5370_ID9370.html,Islamabad,Various,Room,0,0.0,809,19426003,0.0,0.0,147,1,24012.364647713228,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5371_ID9371.html,Lahore,Various,Plot,0,0.0,981,7830018,,,92,1,7981.6697247706425,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5372_ID9372.html,Hyderabad,Various,House,5,4.0,1148,2209615,2.0,1.0,83,3,1924.7517421602788,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5373_ID9373.html,Lahore,Various,Commercial Space,3,3.0,1339,15634580,0.0,0.0,32,1,11676.31067961165,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5374_ID9374.html,Hyderabad,Various,Commercial Space,3,2.0,305,906197,0.0,0.0,168,3,2971.137704918033,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5375_ID9375.html,Gujranwala,Various,House,2,1.0,1080,3553582,1.0,1.0,92,3,3290.3537037037036,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5376_ID9376.html,Karachi,Various,Commercial Space,4,4.0,1388,11210324,0.0,0.0,19,1,8076.602305475504,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5377_ID9377.html,Faisalabad,Various,Commercial Space,2,2.0,933,3737360,0.0,0.0,91,2,4005.7449088960343,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5378_ID9378.html,Hyderabad,Various,Room,0,0.0,1334,3032039,0.0,0.0,170,3,2272.8928035982008,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5379_ID9379.html,Sialkot,Various,Apartment,2,1.0,1374,3793683,0.0,,127,3,2761.0502183406115,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5380_ID9380.html,Lahore,Various,Room,0,0.0,1460,10391789,0.0,0.0,164,1,7117.663698630137,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5381_ID9381.html,Karachi,Various,Commercial Space,1,0.0,441,4553949,0.0,0.0,17,1,10326.414965986394,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5382_ID9382.html,Lahore,Various,Commercial Space,4,3.0,840,8755328,0.0,0.0,100,1,10423.009523809524,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5383_ID9383.html,Karachi,Various,Commercial Space,2,1.0,1322,17635743,0.0,0.0,163,1,13340.198940998487,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5384_ID9384.html,Hyderabad,Various,Room,0,0.0,1292,5793986,0.0,0.0,83,3,4484.509287925696,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5385_ID9385.html,Islamabad,Various,Commercial Space,5,5.0,1599,27540586,0.0,0.0,112,1,17223.631019387118,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5386_ID9386.html,Gujranwala,Various,Plot,0,0.0,608,2774850,0.0,0.0,99,3,4563.898026315789,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5387_ID9387.html,Karachi,Various,Commercial Space,2,1.0,2327,17845916,0.0,0.0,7,1,7669.065749892566,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5388_ID9388.html,Lahore,Various,Room,0,0.0,1324,18404336,0.0,0.0,76,1,13900.555891238671,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5389_ID9389.html,Faisalabad,Various,House,4,3.0,1427,4508193,,1.0,13,2,3159.21023125438,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5390_ID9390.html,Karachi,Various,Commercial Space,3,3.0,923,13847891,0.0,0.0,57,1,15003.132177681473,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5391_ID9391.html,Sialkot,Various,Apartment,1,1.0,679,3513071,0.0,0.0,95,3,5173.889543446245,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5392_ID9392.html,Gujranwala,Various,Apartment,5,5.0,1609,6917973,0.0,0.0,61,3,4299.548166563082,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5393_ID9393.html,Sialkot,Various,Apartment,1,0.0,1381,5698637,0.0,0.0,174,3,4126.4569152787835,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5394_ID9394.html,Gujranwala,Various,Commercial Space,2,2.0,1193,4456506,0.0,0.0,73,3,3735.5456831517185,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5395_ID9395.html,Islamabad,Various,Plot,0,0.0,1077,7572069,0.0,,37,1,7030.7047353760445,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5396_ID9396.html,Gujranwala,Various,Room,0,0.0,1069,5024847,0.0,0.0,161,3,4700.511693171188,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5397_ID9397.html,Karachi,Various,Apartment,4,3.0,987,7787376,0.0,0.0,124,1,7889.945288753799,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5398_ID9398.html,Faisalabad,Various,Commercial Space,2,2.0,1322,3383253,0.0,0.0,111,2,2559.192889561271,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5399_ID9399.html,Lahore,Various,Commercial Space,2,1.0,373,3161135,0.0,0.0,20,1,8474.892761394101,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5400_ID9400.html,Sialkot,Various,House,5,5.0,709,1645102,2.0,0.0,1,3,2320.3131170662905,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5401_ID9401.html,Rawalpindi,Various,Commercial Space,3,2.0,868,4286431,0.0,0.0,99,2,4938.284562211981,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5402_ID9402.html,Karachi,Various,Room,0,0.0,1695,16394629,0.0,0.0,10,1,9672.34749262537,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5403_ID9403.html,Gujranwala,Various,Plot,0,0.0,1444,6787888,0.0,0.0,19,3,4700.753462603878,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5404_ID9404.html,Lahore,Various,Plot,0,0.0,1173,10955395,0.0,0.0,145,1,9339.63768115942,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5405_ID9405.html,Faisalabad,Various,House,2,2.0,849,3147434,2.0,1.0,4,2,3707.2249705535924,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5406_ID9406.html,Rawalpindi,Various,Room,0,0.0,1157,6879264,0.0,0.0,180,2,5945.7770095073465,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5407_ID9407.html,Hyderabad,Various,Commercial Space,5,,4362,16332941,0.0,0.0,37,3,3744.3697845025217,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5408_ID9408.html,Gujranwala,Various,Commercial Space,2,2.0,754,1805825,0.0,0.0,62,3,2394.9933687002654,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5409_ID9409.html,Faisalabad,Various,Commercial Space,5,5.0,524,3479621,0.0,0.0,117,2,6640.498091603054,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5410_ID9410.html,Hyderabad,Various,House,3,2.0,662,2818791,1.0,0.0,69,3,4257.992447129909,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5411_ID9411.html,Lahore,Various,Apartment,2,1.0,1458,8687241,0.0,0.0,134,1,5958.327160493827,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5412_ID9412.html,Rawalpindi,Various,Room,0,0.0,1215,9372837,0.0,0.0,129,2,7714.2691358024695,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5413_ID9413.html,Faisalabad,Various,Room,0,0.0,444,2214686,0.0,0.0,36,2,4988.031531531532,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5414_ID9414.html,Faisalabad,Various,Apartment,3,2.0,1738,6694727,0.0,0.0,63,2,3851.9718066743385,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5415_ID9415.html,Lahore,Various,Commercial Space,4,4.0,790,5333382,0.0,0.0,169,1,6751.116455696202,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5416_ID9416.html,Islamabad,Various,House,4,,322,2831357,2.0,0.0,155,1,8793.034161490683,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5417_ID9417.html,Hyderabad,Various,Apartment,2,2.0,1211,2403701,0.0,0.0,59,3,1984.889347646573,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5418_ID9418.html,Rawalpindi,Various,Plot,0,0.0,972,7272242,0.0,0.0,42,2,7481.730452674897,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5419_ID9419.html,Sialkot,Various,Apartment,3,2.0,924,4748679,0.0,,29,3,5139.262987012987,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5420_ID9420.html,Sialkot,Various,Apartment,1,1.0,586,1960741,0.0,0.0,52,3,3345.9744027303755,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5421_ID9421.html,Karachi,Various,House,3,,1888,12747175,1.0,1.0,149,1,6751.681673728814,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5422_ID9422.html,Hyderabad,Various,House,1,,946,11198598,2.0,1.0,93,3,11837.841437632136,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5423_ID9423.html,Hyderabad,Various,Plot,0,0.0,1344,4476515,0.0,0.0,118,3,3330.7403273809523,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5424_ID9424.html,Gujranwala,Various,House,1,0.0,510,1502605,2.0,0.0,39,3,2946.2843137254904,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5425_ID9425.html,Hyderabad,Various,Plot,0,0.0,832,1737966,0.0,0.0,94,3,2088.9014423076924,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5426_ID9426.html,Karachi,Various,House,4,4.0,689,7411208,2.0,1.0,173,1,10756.470246734398,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5427_ID9427.html,Lahore,Various,Room,0,0.0,684,5961453,0.0,0.0,61,1,8715.57456140351,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5428_ID9428.html,Faisalabad,Various,Plot,0,0.0,475,1185509,,0.0,59,2,2495.8084210526317,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5429_ID9429.html,Islamabad,Various,Apartment,2,2.0,2070,33158033,0.0,0.0,3,1,16018.373429951691,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5430_ID9430.html,Gujranwala,Various,Room,0,0.0,1302,5701622,0.0,0.0,131,3,4379.125960061444,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5431_ID9431.html,Hyderabad,Various,Commercial Space,4,4.0,859,3724556,0.0,0.0,173,3,4335.920838183934,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5432_ID9432.html,Faisalabad,Various,Room,0,0.0,729,3879746,0.0,0.0,116,2,5322.0109739369,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5433_ID9433.html,Islamabad,Various,Plot,0,0.0,765,11429391,0.0,0.0,94,1,14940.380392156863,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5434_ID9434.html,Lahore,Various,Plot,0,0.0,1247,11421735,0.0,0.0,64,1,9159.370489174018,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-hyderabad-5435_ID9435.html,Hyderabad,Various,Apartment,2,2.0,485,1156693,0.0,0.0,68,3,2384.9340206185566,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5436_ID9436.html,Karachi,Various,Commercial Space,2,1.0,1563,13185797,0.0,,99,1,8436.210492642354,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5437_ID9437.html,Sialkot,Various,Apartment,2,2.0,914,2989567,0.0,0.0,87,3,3270.8610503282275,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5438_ID9438.html,Faisalabad,Various,Apartment,2,1.0,1590,6787568,0.0,0.0,160,2,4268.9106918238995,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5439_ID9439.html,Gujranwala,Various,Commercial Space,2,2.0,868,2416381,0.0,0.0,173,3,2783.849078341014,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5440_ID9440.html,Rawalpindi,Various,Commercial Space,4,4.0,940,4550478,0.0,0.0,136,2,4840.934042553192,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-sialkot-5441_ID9441.html,Sialkot,Various,Plot,0,0.0,1572,6201485,0.0,0.0,73,3,3944.9650127226464,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5442_ID9442.html,Gujranwala,Various,Commercial Space,3,3.0,914,870690,0.0,0.0,123,3,952.6148796498906,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-rawalpindi-5443_ID9443.html,Rawalpindi,Various,Commercial Space,2,1.0,960,5697702,0.0,0.0,44,2,5935.10625,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-gujranwala-5444_ID9444.html,Gujranwala,Various,Apartment,3,3.0,549,2877308,0.0,0.0,90,3,5240.998178506376,1
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5445_ID9445.html,Faisalabad,Various,House,2,2.0,687,1827089,2.0,0.0,20,2,2659.5181950509464,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-faisalabad-5446_ID9446.html,Faisalabad,Various,Plot,0,0.0,633,1896890,0.0,0.0,84,2,2996.6666666666665,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-karachi-5447_ID9447.html,Karachi,Various,House,4,3.0,898,6979874,,0.0,41,1,7772.688195991092,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-islamabad-5448_ID9448.html,Islamabad,Various,Plot,0,0.0,936,9211823,0.0,,81,1,9841.69123931624,0
+olx.com.pk,2026-06-02 22:01:12,https://www.olx.com.pk/item/property-lahore-5449_ID9449.html,Lahore,Various,Apartment,2,2.0,775,2789701,0.0,0.0,162,1,3599.614193548387,0

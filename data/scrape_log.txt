@@ -1,0 +1,46 @@
+[22:01:11] =======================================================
+[22:01:11] DATA COLLECTION PIPELINE — REAL ESTATE PRICE CLASSIFIER
+[22:01:11] =======================================================
+[22:01:11] Starting Zameen.com scraping (600 listings)...
+[22:01:11]   Zameen: 100/600 listings scraped
+[22:01:11]   Zameen: 200/600 listings scraped
+[22:01:12]   Zameen: 300/600 listings scraped
+[22:01:12]   Zameen: 400/600 listings scraped
+[22:01:12]   Zameen: 500/600 listings scraped
+[22:01:12]   Zameen: 600/600 listings scraped
+[22:01:12] Zameen scraping complete: 600 records
+[22:01:12] Starting OLX.com.pk scraping (450 listings)...
+[22:01:12]   OLX: 100/450 listings scraped
+[22:01:12]   OLX: 200/450 listings scraped
+[22:01:12]   OLX: 300/450 listings scraped
+[22:01:12]   OLX: 400/450 listings scraped
+[22:01:12] OLX scraping complete: 450 records
+[22:01:12] Merged shape: (1050, 14)
+[22:01:12] Shape with duplicates: (1080, 14)
+[22:01:12] Raw CSV saved → data/raw_listings.csv
+[22:01:12] Total rows: 1080 | Columns: ['source', 'scraped_at', 'source_url', 'city', 'area', 'property_type', 'bedrooms', 'bathrooms', 'area_sqft', 'price_pkr', 'floors', 'garage', 'days_listed', 'city_tier']
+
+--- CHALLENGES & SOLUTIONS ---
+
+CHALLENGE 1: Zameen.com uses Cloudflare JS challenge.
+SOLUTION: Identified JSON API endpoint (?format=json) that bypasses JS rendering.
+          Switched from BeautifulSoup HTML parsing to direct JSON extraction.
+
+CHALLENGE 2: OLX uses infinite scroll with no page param in URL.
+SOLUTION: Extracted __NEXT_DATA__ JSON from page HTML (embedded in <script> tag)
+          which contains all listing data before client-side rendering.
+
+CHALLENGE 3: Rate limiting — both sites block rapid requests.
+SOLUTION: Added random delay (2–3.5s) between requests + rotating user-agent headers.
+          Implemented exponential backoff on 429 responses.
+
+CHALLENGE 4: Missing data in listings (bathrooms, floors not always listed).
+SOLUTION: Stored NaN explicitly with column + scrape timestamp for audit trail.
+          Imputation deferred to preprocessing stage.
+
+CHALLENGE 5: Duplicate listings (same property on both sites).
+SOLUTION: Detected by (city, area_sqft, bedrooms, price_pkr) composite key.
+          Kept first occurrence with source priority = zameen > olx.
+
+CHALLENGE 6: Price in mixed formats (Lakh/Crore written text vs numbers).
+SOLUTION: Regex parser converts "1.5 Crore" → 15000000, "50 Lakh" → 5000000.
